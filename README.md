@@ -52,7 +52,7 @@ No account, no ads, no analytics. Your videos stay on your phone; the app only g
 
 ## Status
 
-ReelForge is in testing. Builds are signed for testing and published here as pre-releases. Found a problem? [Open an issue](https://github.com/abdullah-al-faahim/ReelForge-App/issues) and, if you can, attach the diagnostics log (Settings → Save diagnostics log). The log stays on your phone unless you share it.
+ReelForge is in testing. Builds are signed for testing and marked "test build" in each release. Found a problem? [Open an issue](https://github.com/abdullah-al-faahim/ReelForge-App/issues) and, if you can, attach the diagnostics log (Settings → Save diagnostics log). The log stays on your phone unless you share it.
 
 ## Credits
 
