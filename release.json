@@ -1,0 +1,6 @@
+{
+  "version": "0.1.3",
+  "date": "2026-11-28",
+  "sizeBytes": 10527797,
+  "notes": "Smaller download and new settings. Installs over earlier versions and keeps your projects.\n\n## Install\nOn your Android phone, download `ReelForge.apk` below and open it. If Android asks, allow your browser or file manager to install unknown apps. Needs Android 8.0 or newer on a 64-bit ARM phone.\n\n## New\n- **Default export settings**: pick your usual resolution, frame rate and codec in Settings; the export screen starts with them and you can still change them per video.\n- **About**: version, developer and links to the website, privacy policy and issue tracker, in Settings.\n- **Much smaller app**: about 10 MB instead of 52 MB.\n\n## Also in this version\n- Black-and-white design and new icon.\n- Detach a clip's audio, add the sound of another video, \"+ Add audio\" lane.\n- Transition button on every cut; back-to-timeline button on every panel.\n- 4K and 60 fps export with automatic codec choice.\n- Smoother preview at cuts; playback starts reliably from 0:00.\n\nThis is a test build (pre-release).\n"
+}
