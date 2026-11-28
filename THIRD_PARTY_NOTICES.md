@@ -1,0 +1,27 @@
+# Third-party notices
+
+ReelForge includes the following open-source software and assets. Each is used under its own license.
+
+## Libraries (Apache License 2.0 unless noted)
+
+AndroidX (Core, Activity, Lifecycle, Navigation, Compose, Material 3, Hilt Navigation, Hilt Work, Room, WorkManager, ExifInterface, Media3 Transformer, Effect and ExoPlayer), Dagger and Hilt, Guava, Kotlin standard library, kotlinx.coroutines, kotlinx.serialization. Annotation-only dependencies: error_prone_annotations and j2objc-annotations (Apache 2.0), checker-qual (MIT).
+
+Apache License 2.0: https://www.apache.org/licenses/LICENSE-2.0
+
+## Native code
+
+**whisper.cpp** (with ggml), MIT License, Copyright (c) 2023-2026 The ggml authors. https://github.com/ggml-org/whisper.cpp (full text in `assets/whisper.cpp-LICENSE.txt`)
+
+Speech models (ggml Whisper tiny, base and small, q5_1) are downloaded by the app on request from https://huggingface.co/ggerganov/whisper.cpp and are not bundled. MIT License.
+
+## Fonts (SIL Open Font License 1.1)
+
+Hind Siliguri, Noto Sans Bengali, Noto Serif Bengali, Anek Bangla, Baloo Da 2, Tiro Bangla, Inter, Poppins, Montserrat, Bebas Neue, Oswald, Anton, Lobster, Pacifico, Playfair Display. From https://github.com/google/fonts. License text: https://openfontlicense.org (the full text for each family ships inside the app). The website uses Poppins; its license is in `assets/Poppins-OFL.txt`.
+
+## Sounds
+
+The bundled sound effects and music loops are original works made for ReelForge and released under CC0 1.0.
+
+## Library media
+
+Photos, videos and sounds found through the in-app library (Openverse, Pexels, Pixabay, Freesound) belong to their creators and are used under the license shown on each item. The app lists credits for every item you use.

@@ -1,2 +1,61 @@
-# ReelForge-App
-ReelForge: free video editor for reels and shorts on Android. Download the APK. No watermark, no account, no ads.
+<p align="center">
+  <img src="assets/icon.png" width="128" alt="ReelForge icon">
+</p>
+
+<h1 align="center">ReelForge</h1>
+
+<p align="center">
+  Free video editor for reels, shorts and stories. Runs on your phone. No watermark, no account, no ads.
+</p>
+
+<p align="center">
+  <a href="https://github.com/abdullah-al-faahim/ReelForge-App/releases/latest/download/ReelForge.apk">
+    <img src="https://img.shields.io/github/v/release/abdullah-al-faahim/ReelForge-App?include_prereleases&label=Download%20APK&style=for-the-badge&color=000000&labelColor=000000&logo=android&logoColor=white" alt="Download the latest APK">
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://abdullah-al-faahim.github.io/ReelForge-App/">Website</a> ·
+  <a href="https://github.com/abdullah-al-faahim/ReelForge-App/releases">All versions</a> ·
+  <a href="https://abdullah-al-faahim.github.io/ReelForge-App/privacy.html">Privacy</a>
+</p>
+
+<p align="center">
+  <img src="screenshots/home.png" width="240" alt="Project list">
+  &nbsp;
+  <img src="screenshots/editor.png" width="240" alt="Editor with timeline">
+</p>
+
+## Features
+
+- **Timeline editing**: multi-track timeline, trim, split, speed and speed ramps, keyframes, photo overlays with blend modes and masks
+- **Separate sound**: detach a clip's audio onto its own track, add music, sound effects, voice-over, or the sound of another video
+- **Transitions at every cut**: tap the button on a cut to pick its transition
+- **Captions on the phone**: automatic captions in English, Bangla and many more languages; animated text and Bangla fonts; .srt and .vtt export
+- **Music tools**: beat detection, cut to the beat, ducking and loudness levelling
+- **Smart tools**: remove silences, reframe wide video to vertical, turn long videos into short highlights, 15 templates
+- **Free media library**: photos, videos, music and sounds from Openverse, Pexels, Pixabay and Freesound, with license badges and ready-to-copy credits
+- **Export**: up to 4K, 30 or 60 fps, H.264 or HEVC, no watermark
+- **English and Bangla** interface
+
+## Install
+
+1. On your Android phone, tap **Download APK** above (or open the [latest release](https://github.com/abdullah-al-faahim/ReelForge-App/releases/latest)).
+2. Open the downloaded `ReelForge.apk`. If Android asks, allow your browser or file manager to install unknown apps.
+3. Updates install over the previous version and keep your projects.
+
+Needs Android 8.0 or newer on a 64-bit ARM phone (almost every phone from the last several years).
+
+## Privacy
+
+No account, no ads, no analytics. Your videos stay on your phone; the app only goes online when you download a caption model or search the free media library. Read the full [privacy policy](https://abdullah-al-faahim.github.io/ReelForge-App/privacy.html).
+
+## Status
+
+ReelForge is in testing. Builds are signed for testing and published here as pre-releases. Found a problem? [Open an issue](https://github.com/abdullah-al-faahim/ReelForge-App/issues) and, if you can, attach the diagnostics log (Settings → Save diagnostics log). The log stays on your phone unless you share it.
+
+## Credits
+
+Made by **Abdullah Al Faahim**.
+
+ReelForge's source code is not published in this repository; this repository hosts releases and the website. Open-source components and assets bundled in the app are listed in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). The editor screenshot shows "Twin Trees" by Doug Hay ([source](https://www.flickr.com/photos/7671700@N08/6208973391), CC BY 2.0).
