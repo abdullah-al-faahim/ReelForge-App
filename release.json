@@ -1,6 +1,6 @@
 {
-  "version": "0.1.7",
+  "version": "0.1.8",
   "date": "2026-11-29",
-  "sizeBytes": 10709608,
-  "notes": "Fixes the play button sometimes not playing. Installs over earlier versions and keeps your projects.\n\n## Install\nOn your Android phone, download `ReelForge.apk` below and open it. If Android asks, allow your browser or file manager to install unknown apps. Needs Android 8.0 or newer on a 64-bit ARM phone.\n\n## Fixed\n- **Play did nothing sometimes.** Projects whose first clip was muted (for example after Detach audio) could not start from the beginning; this is fixed.\n- If playback gets stuck or the player hits an error, the preview now reloads at the playhead and keeps playing.\n- Tapping the button while playback is starting now pauses, instead of doing nothing.\n- Pressing play at the end starts again from the beginning, and playback stops at the end of the timeline.\n\nThis is a test build.\n"
+  "sizeBytes": 10763126,
+  "notes": "Crop, voice effects, noise reduction and GIF export, plus another play fix. Installs over earlier versions and keeps your projects.\n\n## Install\nOn your Android phone, download `ReelForge.apk` below and open it. If Android asks, allow your browser or file manager to install unknown apps. Needs Android 8.0 or newer on a 64-bit ARM phone.\n\n## New\n- **Crop**: select a clip, tap Crop, pick Original, 9:16, 1:1, 4:5 or 16:9, then zoom and move the crop. The crop shows when you let go of a slider.\n- **Voice effects**: Chipmunk, Deep, Robot, Echo, Radio and Megaphone for any clip with sound.\n- **Reduce noise**: lowers steady hum and hiss between words.\n- **GIF export**: in the export settings choose GIF and a size (240p, 320p, 480p). You get a looping GIF of the first 15 seconds in Pictures/ReelForge.\n\n## Fixed\n- Play did nothing when the playhead was before a music or voice clip that starts later in the video.\n\nThis is a test build.\n"
 }
