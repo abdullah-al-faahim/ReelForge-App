@@ -1,6 +1,6 @@
 {
-  "version": "0.1.8",
+  "version": "0.1.9",
   "date": "2026-11-29",
-  "sizeBytes": 10763126,
-  "notes": "Crop, voice effects, noise reduction and GIF export, plus another play fix. Installs over earlier versions and keeps your projects.\n\n## Install\nOn your Android phone, download `ReelForge.apk` below and open it. If Android asks, allow your browser or file manager to install unknown apps. Needs Android 8.0 or newer on a 64-bit ARM phone.\n\n## New\n- **Crop**: select a clip, tap Crop, pick Original, 9:16, 1:1, 4:5 or 16:9, then zoom and move the crop. The crop shows when you let go of a slider.\n- **Voice effects**: Chipmunk, Deep, Robot, Echo, Radio and Megaphone for any clip with sound.\n- **Reduce noise**: lowers steady hum and hiss between words.\n- **GIF export**: in the export settings choose GIF and a size (240p, 320p, 480p). You get a looping GIF of the first 15 seconds in Pictures/ReelForge.\n\n## Fixed\n- Play did nothing when the playhead was before a music or voice clip that starts later in the video.\n\nThis is a test build.\n"
+  "sizeBytes": 10765246,
+  "notes": "Reverse and Replace. Installs over earlier versions and keeps your projects.\n\n## Install\nOn your Android phone, download `ReelForge.apk` below and open it. If Android asks, allow your browser or file manager to install unknown apps. Needs Android 8.0 or newer on a 64-bit ARM phone.\n\n## New\n- **Reverse**: select a video clip and tap Reverse. The clip plays backwards, sound included, and keeps its place, length, filters and effects. Long or 4K clips take a while to prepare.\n- **Replace**: select a clip, tap Replace and pick a photo or video. The new media takes the clip's place and keeps its length and edits. A video shorter than the clip cannot replace it.\n\nThis is a test build.\n"
 }
