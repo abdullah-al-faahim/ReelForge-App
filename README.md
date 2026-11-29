@@ -35,6 +35,7 @@
 - **Music tools**: beat detection, cut to the beat, ducking and loudness levelling
 - **Smart tools**: remove silences, reframe wide video to vertical, turn long videos into short highlights, 15 templates
 - **Free media library**: photos, videos, music and sounds from Openverse, Pexels, Pixabay and Freesound, with license badges and ready-to-copy credits
+- **Clip animations, freeze frame and text to speech**: zoom, slide, fade and spin in or out; freeze any frame; turn titles into a voice-over
 - **Stickers and backgrounds**: emoji stickers; blur or colour behind clips that do not fill the frame; six aspect ratios
 - **Export**: 480p to 4K, 24 to 60 fps, bitrate up to 100 Mbps, H.264 or HEVC, no watermark
 - **English and Bangla** interface
