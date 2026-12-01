@@ -1,6 +1,6 @@
 {
-  "version": "0.2.1",
-  "date": "2026-12-01",
-  "sizeBytes": 27156502,
-  "notes": "Remove background. Installs over earlier versions and keeps your projects.\n\n## Install\nOn your Android phone, download `ReelForge.apk` below and open it. If Android asks, allow your browser or file manager to install unknown apps. Needs Android 8.0 or newer on a 64-bit ARM phone.\n\n## New\n- **Remove background**: select a video clip with a person and tap Remove background. The person is cut out on your phone, offline. Put the clip on an overlay track to place the person over another video; on the main track the background turns black. It takes a while; a progress bar shows how far it has got.\n\nThis is a test build.\n"
+  "version": "0.2.2",
+  "date": "2026-12-02",
+  "sizeBytes": 27159522,
+  "notes": "Stabilize, Blur background and Auto enhance. Installs over earlier versions and keeps your projects.\n\n## Install\nOn your Android phone, download `ReelForge.apk` below and open it. If Android asks, allow your browser or file manager to install unknown apps. Needs Android 8.0 or newer on a 64-bit ARM phone.\n\n## New\n- **Stabilize**: select a shaky video clip and tap Stabilize. The app tracks the camera shake and steadies it, zooming in slightly to hide the moving edges. Works on side-to-side and up-down shake.\n- **Blur background**: keeps the person sharp and blurs everything behind them, like portrait mode. Works on your phone, offline.\n- **Auto enhance**: one tap sets brightness, contrast, colour and sharpness for the clip or photo. Fine-tune it afterwards in Adjust.\n\nStabilize and Blur background take a while; a progress bar shows how far they have got. Each can be undone.\n\nThis is a test build.\n"
 }
