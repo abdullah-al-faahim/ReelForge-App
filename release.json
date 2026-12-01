@@ -1,6 +1,6 @@
 {
-  "version": "0.2.0",
+  "version": "0.2.1",
   "date": "2026-12-01",
-  "sizeBytes": 10792269,
-  "notes": "Keyframe curves, photo backgrounds and a progress bar. Installs over earlier versions and keeps your projects.\n\n## Install\nOn your Android phone, download `ReelForge.apk` below and open it. If Android asks, allow your browser or file manager to install unknown apps. Needs Android 8.0 or newer on a 64-bit ARM phone.\n\n## New\n- **Keyframe curves**: put the playhead on a keyframe and open Adjust. Choose Linear, Ease in, Ease out, Ease in-out or Hold for the move to the next keyframe.\n- **Photo background**: Background > Photo fills the space around fitted clips with a picture you pick. Change photo picks another.\n- **Progress bar**: Reverse shows how far it has got.\n\nThis is a test build.\n"
+  "sizeBytes": 27156502,
+  "notes": "Remove background. Installs over earlier versions and keeps your projects.\n\n## Install\nOn your Android phone, download `ReelForge.apk` below and open it. If Android asks, allow your browser or file manager to install unknown apps. Needs Android 8.0 or newer on a 64-bit ARM phone.\n\n## New\n- **Remove background**: select a video clip with a person and tap Remove background. The person is cut out on your phone, offline. Put the clip on an overlay track to place the person over another video; on the main track the background turns black. It takes a while; a progress bar shows how far it has got.\n\nThis is a test build.\n"
 }
