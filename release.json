@@ -1,6 +1,6 @@
 {
-  "version": "0.1.9",
-  "date": "2026-11-29",
-  "sizeBytes": 10765246,
-  "notes": "Reverse and Replace. Installs over earlier versions and keeps your projects.\n\n## Install\nOn your Android phone, download `ReelForge.apk` below and open it. If Android asks, allow your browser or file manager to install unknown apps. Needs Android 8.0 or newer on a 64-bit ARM phone.\n\n## New\n- **Reverse**: select a video clip and tap Reverse. The clip plays backwards, sound included, and keeps its place, length, filters and effects. Long or 4K clips take a while to prepare.\n- **Replace**: select a clip, tap Replace and pick a photo or video. The new media takes the clip's place and keeps its length and edits. A video shorter than the clip cannot replace it.\n\nThis is a test build.\n"
+  "version": "0.2.0",
+  "date": "2026-12-01",
+  "sizeBytes": 10792269,
+  "notes": "Keyframe curves, photo backgrounds and a progress bar. Installs over earlier versions and keeps your projects.\n\n## Install\nOn your Android phone, download `ReelForge.apk` below and open it. If Android asks, allow your browser or file manager to install unknown apps. Needs Android 8.0 or newer on a 64-bit ARM phone.\n\n## New\n- **Keyframe curves**: put the playhead on a keyframe and open Adjust. Choose Linear, Ease in, Ease out, Ease in-out or Hold for the move to the next keyframe.\n- **Photo background**: Background > Photo fills the space around fitted clips with a picture you pick. Change photo picks another.\n- **Progress bar**: Reverse shows how far it has got.\n\nThis is a test build.\n"
 }
