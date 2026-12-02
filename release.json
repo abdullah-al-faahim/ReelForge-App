@@ -1,6 +1,6 @@
 {
-  "version": "0.2.7",
+  "version": "0.2.8",
   "date": "2026-12-02",
-  "sizeBytes": 27209350,
-  "notes": "Effects, filters and adjustments now work on photo overlays. Installs over earlier versions and keeps your projects.\n\n## Install\nOn your Android phone, download `ReelForge.apk` below and open it. If Android asks, allow your browser or file manager to install unknown apps. Needs Android 8.0 or newer on a 64-bit ARM phone.\n\n## New\n- **Effects on photo overlays**: filters, Adjust, Auto enhance, effects such as Blur, Glitch and Retouch, chroma key and masks now apply to photos on overlay tracks and to drawings, in the preview and the exported video.\n\nEach change can be undone. This is a test build.\n"
+  "sizeBytes": 27209802,
+  "notes": "Projects without a main video now play, and picked clips can move to the playhead together. Installs over earlier versions and keeps your projects.\n\n## Install\nOn your Android phone, download `ReelForge.apk` below and open it. If Android asks, allow your browser or file manager to install unknown apps. Needs Android 8.0 or newer on a 64-bit ARM phone.\n\n## New\n- **To playhead**: with several clips selected, To playhead moves them together so the first one starts at the playhead. Handy before a split-screen Layout.\n\n## Fixed\n- A project with only overlays, titles or music (nothing on the main track) now plays and exports on a black background instead of showing nothing.\n\n## Known issue\n- A portrait phone video used as an overlay and arranged with Layout may be missing from the exported video, although the preview shows it.\n\nEach change can be undone. This is a test build.\n"
 }
