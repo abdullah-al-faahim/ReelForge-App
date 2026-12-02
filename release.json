@@ -1,6 +1,6 @@
 {
-  "version": "0.2.3",
+  "version": "0.2.4",
   "date": "2026-12-02",
-  "sizeBytes": 27180338,
-  "notes": "Motion tracking, copy and paste look, and audio export. Installs over earlier versions and keeps your projects.\n\n## Install\nOn your Android phone, download `ReelForge.apk` below and open it. If Android asks, allow your browser or file manager to install unknown apps. Needs Android 8.0 or newer on a 64-bit ARM phone.\n\n## New\n- **Track**: place a title, sticker or overlay on something in your video, select it and tap Track. It follows that object as it moves. Fine-tune the path afterwards with keyframes.\n- **Copy look, Paste look, Apply to all**: copy a clip's filters, adjustments, effects, animations and voice effect, then paste them onto another clip or onto every clip of the track at once.\n- **Audio export**: in the export settings choose Audio to save the sound of your edit as an M4A file in Music/ReelForge.\n\n## Fixed\n- Keyframes on titles and stickers now move them in the preview and the exported video.\n\nEach change can be undone. This is a test build.\n"
+  "sizeBytes": 27183694,
+  "notes": "Draw on video, curved text and gradient text. Installs over earlier versions and keeps your projects.\n\n## Install\nOn your Android phone, download `ReelForge.apk` below and open it. If Android asks, allow your browser or file manager to install unknown apps. Needs Android 8.0 or newer on a 64-bit ARM phone.\n\n## New\n- **Draw**: tap Draw and draw on the video with a pen, marker or neon brush in any colour and size. Undo and Clear as you go; Done adds the drawing as an overlay you can move, time, animate and track.\n- **Curved text**: in Text, Style, drag Curve to bend a title into an arch or a smile.\n- **Gradient text**: pick a Gradient colour so the text fades from its colour to the second one.\n\nEach change can be undone. This is a test build.\n"
 }
