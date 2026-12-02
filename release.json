@@ -1,6 +1,6 @@
 {
-  "version": "0.2.14",
+  "version": "0.2.15",
   "date": "2026-12-02",
-  "sizeBytes": 27912436,
-  "notes": "Faster navigation in long videos and a loudness report. Installs over earlier versions and keeps your projects.\n\n## Install\nOn your Android phone, download `ReelForge.apk` below and open it. If Android asks, allow your browser or file manager to install unknown apps. Needs Android 8.0 or newer on a 64-bit ARM phone.\n\n## New\n- **Minimap**: a strip above the timeline shows your whole video. Tap or drag on it to jump anywhere.\n- **Jump**: the arrows beside it jump to the previous or next marker or cut.\n- **Fit**: one tap zooms the timeline out to show the whole video.\n- **Loudness report**: after you export a video or audio, ReelForge shows how loud it came out and its peak, next to your loudness target.\n\nThis is a test build.\n"
+  "sizeBytes": 27912432,
+  "notes": "Exports now reach the loudness target and keep stereo sound. Installs over earlier versions and keeps your projects.\n\n## Install\nOn your Android phone, download `ReelForge.apk` below and open it. If Android asks, allow your browser or file manager to install unknown apps. Needs Android 8.0 or newer on a 64-bit ARM phone.\n\n## Fixed\n- When the first clip of a video had mono sound, the whole export was mono: music lost its stereo width and the video came out about 4 dB quieter than the loudness target. Exports are now always stereo and reach the target.\n\nThis is a test build.\n"
 }
