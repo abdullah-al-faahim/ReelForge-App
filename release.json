@@ -1,6 +1,6 @@
 {
-  "version": "0.2.11",
+  "version": "0.2.12",
   "date": "2026-12-02",
-  "sizeBytes": 27215354,
-  "notes": "Storage manager, length warnings and a countdown hook. Installs over earlier versions and keeps your projects.\n\n## Install\nOn your Android phone, download `ReelForge.apk` below and open it. If Android asks, allow your browser or file manager to install unknown apps. Needs Android 8.0 or newer on a 64-bit ARM phone.\n\n## New\n- **Storage**: Settings shows how much space the cache, edited media and downloads take. Clear the cache, or remove edited clips that no project uses any more.\n- **Length warnings**: the export settings tell you when a video is too long for Facebook Reels, Instagram Reels, YouTube Shorts or TikTok.\n- **3, 2, 1 countdown**: in Stickers, add a big popping countdown at the playhead in one tap.\n\nThis is a test build.\n"
+  "sizeBytes": 27236042,
+  "notes": "Cover pictures and your own fonts. Installs over earlier versions and keeps your projects.\n\n## Install\nOn your Android phone, download `ReelForge.apk` below and open it. If Android asks, allow your browser or file manager to install unknown apps. Needs Android 8.0 or newer on a 64-bit ARM phone.\n\n## New\n- **Cover**: the Cover tool picks a frame for your video's cover and lets you write a title on it. Save cover puts the picture in Pictures/ReelForge and uses it as the project's thumbnail.\n- **Your own fonts**: in Text, Font, tap Import font and pick a .ttf or .otf file. It appears at the top of the font list.\n\nThis is a test build.\n"
 }
