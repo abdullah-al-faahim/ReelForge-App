@@ -1,6 +1,6 @@
 {
-  "version": "0.2.16",
+  "version": "0.2.17",
   "date": "2026-12-02",
-  "sizeBytes": 27912432,
-  "notes": "The preview now shows titles and photos in front of video overlays, like the exported video. Installs over earlier versions and keeps your projects.\n\n## Install\nOn your Android phone, download `ReelForge.apk` below and open it. If Android asks, allow your browser or file manager to install unknown apps. Needs Android 8.0 or newer on a 64-bit ARM phone.\n\n## Fixed\n- In projects with picture-in-picture videos, titles, captions, stickers and photos appeared behind those videos in the preview, though the export put them in front. The preview now matches the export.\n- Tapping the timeline of an empty project no longer closes the app.\n\nThis is a test build.\n"
+  "sizeBytes": 27931860,
+  "notes": "Animated graphic stickers. Installs over earlier versions and keeps your projects.\n\n## Install\nOn your Android phone, download `ReelForge.apk` below and open it. If Android asks, allow your browser or file manager to install unknown apps. Needs Android 8.0 or newer on a 64-bit ARM phone.\n\n## New\n- **Graphics** in Stickers: an arrow, circle, box and underline that draw themselves on, a progress bar that fills over the clip, a Subscribe button that gets clicked, and a Like heart that fills and pops. Move, resize, turn, recolour and time them like titles.\n\n## Fixed\n- Titles, stickers and photos that run past the end of your main video are no longer cut from the export, and they keep their size there.\n\nThis is a test build.\n"
 }
