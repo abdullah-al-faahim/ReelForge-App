@@ -1,6 +1,6 @@
 {
-  "version": "0.2.9",
+  "version": "0.2.10",
   "date": "2026-12-02",
-  "sizeBytes": 27209802,
-  "notes": "Fix for split-screen videos in projects without a main video. Installs over earlier versions and keeps your projects.\n\n## Install\nOn your Android phone, download `ReelForge.apk` below and open it. If Android asks, allow your browser or file manager to install unknown apps. Needs Android 8.0 or newer on a 64-bit ARM phone.\n\n## Fixed\n- In a project with nothing on the main track, a video overlay arranged with Layout (or cropped) was missing from the exported video. It now exports as the preview shows it.\n\nThis is a test build.\n"
+  "sizeBytes": 27210562,
+  "notes": "Fix for videos and photos that stopped opening. Installs over earlier versions and keeps your projects.\n\n## Install\nOn your Android phone, download `ReelForge.apk` below and open it. If Android asks, allow your browser or file manager to install unknown apps. Needs Android 8.0 or newer on a 64-bit ARM phone.\n\n## Fixed\n- Videos and photos added with Replace, or as the background photo, could stop opening after the app restarted or was updated. ReelForge now keeps access to every file you pick.\n- If a file in an older project can no longer be opened, export now says so. Select that clip, tap Replace and pick the same file again to repair the project.\n- Replace no longer refuses a file that is only a fraction of a second shorter than the clip; the clip is shortened to fit.\n\nThis is a test build.\n"
 }
