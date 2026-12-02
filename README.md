@@ -28,7 +28,7 @@
 
 ## Features
 
-- **Timeline editing**: multi-track timeline, trim, split, speed and speed ramps, keyframes, video overlays (picture in picture), photo overlays with blend modes and masks; sliders preview live while you drag; background removal and blur, stabilization, auto enhance, motion tracking, copy and paste look, drawing on video, 3-2-1 countdown, cover picture with title, multi-select, split-screen layouts, skin retouch, crop, reverse, replace, keyframe curves, photo backgrounds, voice effects and noise reduction; GIF and audio-only export
+- **Timeline editing**: multi-track timeline, trim, split, speed and speed ramps, keyframes, video overlays (picture in picture), photo overlays with blend modes and masks; sliders preview live while you drag; background removal and blur, stabilization, auto enhance, motion tracking, copy and paste look, drawing on video, 3-2-1 countdown, recording with a teleprompter, cover picture with title, multi-select, split-screen layouts, skin retouch, crop, reverse, replace, keyframe curves, photo backgrounds, voice effects and noise reduction; GIF and audio-only export
 - **Separate sound**: detach a clip's audio onto its own track, add music, sound effects, voice-over, or the sound of another video
 - **Transitions at every cut**: tap the button on a cut to pick its transition
 - **Captions on the phone**: automatic captions in English, Bangla and many more languages; animated, curved, glowing and gradient text with ready-made styles and your own fonts and Bangla fonts; .srt and .vtt export
