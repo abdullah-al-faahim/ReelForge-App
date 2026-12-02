@@ -1,6 +1,6 @@
 {
-  "version": "0.2.17",
+  "version": "0.2.18",
   "date": "2026-12-02",
-  "sizeBytes": 27931860,
-  "notes": "Animated graphic stickers. Installs over earlier versions and keeps your projects.\n\n## Install\nOn your Android phone, download `ReelForge.apk` below and open it. If Android asks, allow your browser or file manager to install unknown apps. Needs Android 8.0 or newer on a 64-bit ARM phone.\n\n## New\n- **Graphics** in Stickers: an arrow, circle, box and underline that draw themselves on, a progress bar that fills over the clip, a Subscribe button that gets clicked, and a Like heart that fills and pops. Move, resize, turn, recolour and time them like titles.\n\n## Fixed\n- Titles, stickers and photos that run past the end of your main video are no longer cut from the export, and they keep their size there.\n\nThis is a test build.\n"
+  "sizeBytes": 27933224,
+  "notes": "Join clips and a snapping switch. Installs over earlier versions and keeps your projects.\n\n## Install\nOn your Android phone, download `ReelForge.apk` below and open it. If Android asks, allow your browser or file manager to install unknown apps. Needs Android 8.0 or newer on a 64-bit ARM phone.\n\n## New\n- **Join**: select a clip and tap Join to merge it with the next one when they are two halves of the same video, for example after a split you did not mean.\n- **Snapping switch**: the button above the timeline turns snapping on or off, so you can place clips freely when you need to.\n\nThis is a test build.\n"
 }
