@@ -1,6 +1,6 @@
 {
-  "version": "0.2.8",
+  "version": "0.2.9",
   "date": "2026-12-02",
   "sizeBytes": 27209802,
-  "notes": "Projects without a main video now play, and picked clips can move to the playhead together. Installs over earlier versions and keeps your projects.\n\n## Install\nOn your Android phone, download `ReelForge.apk` below and open it. If Android asks, allow your browser or file manager to install unknown apps. Needs Android 8.0 or newer on a 64-bit ARM phone.\n\n## New\n- **To playhead**: with several clips selected, To playhead moves them together so the first one starts at the playhead. Handy before a split-screen Layout.\n\n## Fixed\n- A project with only overlays, titles or music (nothing on the main track) now plays and exports on a black background instead of showing nothing.\n\n## Known issue\n- A portrait phone video used as an overlay and arranged with Layout may be missing from the exported video, although the preview shows it.\n\nEach change can be undone. This is a test build.\n"
+  "notes": "Fix for split-screen videos in projects without a main video. Installs over earlier versions and keeps your projects.\n\n## Install\nOn your Android phone, download `ReelForge.apk` below and open it. If Android asks, allow your browser or file manager to install unknown apps. Needs Android 8.0 or newer on a 64-bit ARM phone.\n\n## Fixed\n- In a project with nothing on the main track, a video overlay arranged with Layout (or cropped) was missing from the exported video. It now exports as the preview shows it.\n\nThis is a test build.\n"
 }
