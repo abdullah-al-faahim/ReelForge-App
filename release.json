@@ -1,6 +1,6 @@
 {
-  "version": "0.2.6",
+  "version": "0.2.7",
   "date": "2026-12-02",
   "sizeBytes": 27209350,
-  "notes": "Split-screen layouts and skin retouch. Installs over earlier versions and keeps your projects.\n\n## Install\nOn your Android phone, download `ReelForge.apk` below and open it. If Android asks, allow your browser or file manager to install unknown apps. Needs Android 8.0 or newer on a 64-bit ARM phone.\n\n## New\n- **Split screen**: select a clip, tap Select, pick 2 to 4 clips, then tap Layout and choose Stack, Side by side or Grid. Each clip is cropped to fill its part of the screen.\n- **Retouch**: in Effects, Retouch smooths skin and brightens it a little, keeping eyes, hair and outlines sharp.\n\n## Changed\n- Effects and Auto enhance are no longer offered on photo overlays, where they had no effect.\n\nEach change can be undone. This is a test build.\n"
+  "notes": "Effects, filters and adjustments now work on photo overlays. Installs over earlier versions and keeps your projects.\n\n## Install\nOn your Android phone, download `ReelForge.apk` below and open it. If Android asks, allow your browser or file manager to install unknown apps. Needs Android 8.0 or newer on a 64-bit ARM phone.\n\n## New\n- **Effects on photo overlays**: filters, Adjust, Auto enhance, effects such as Blur, Glitch and Retouch, chroma key and masks now apply to photos on overlay tracks and to drawings, in the preview and the exported video.\n\nEach change can be undone. This is a test build.\n"
 }
