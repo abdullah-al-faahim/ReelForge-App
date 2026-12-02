@@ -1,6 +1,6 @@
 {
-  "version": "0.2.10",
+  "version": "0.2.11",
   "date": "2026-12-02",
-  "sizeBytes": 27210562,
-  "notes": "Fix for videos and photos that stopped opening. Installs over earlier versions and keeps your projects.\n\n## Install\nOn your Android phone, download `ReelForge.apk` below and open it. If Android asks, allow your browser or file manager to install unknown apps. Needs Android 8.0 or newer on a 64-bit ARM phone.\n\n## Fixed\n- Videos and photos added with Replace, or as the background photo, could stop opening after the app restarted or was updated. ReelForge now keeps access to every file you pick.\n- If a file in an older project can no longer be opened, export now says so. Select that clip, tap Replace and pick the same file again to repair the project.\n- Replace no longer refuses a file that is only a fraction of a second shorter than the clip; the clip is shortened to fit.\n\nThis is a test build.\n"
+  "sizeBytes": 27215354,
+  "notes": "Storage manager, length warnings and a countdown hook. Installs over earlier versions and keeps your projects.\n\n## Install\nOn your Android phone, download `ReelForge.apk` below and open it. If Android asks, allow your browser or file manager to install unknown apps. Needs Android 8.0 or newer on a 64-bit ARM phone.\n\n## New\n- **Storage**: Settings shows how much space the cache, edited media and downloads take. Clear the cache, or remove edited clips that no project uses any more.\n- **Length warnings**: the export settings tell you when a video is too long for Facebook Reels, Instagram Reels, YouTube Shorts or TikTok.\n- **3, 2, 1 countdown**: in Stickers, add a big popping countdown at the playhead in one tap.\n\nThis is a test build.\n"
 }
