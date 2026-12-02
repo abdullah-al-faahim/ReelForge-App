@@ -1,6 +1,6 @@
 {
-  "version": "0.2.4",
+  "version": "0.2.5",
   "date": "2026-12-02",
-  "sizeBytes": 27183694,
-  "notes": "Draw on video, curved text and gradient text. Installs over earlier versions and keeps your projects.\n\n## Install\nOn your Android phone, download `ReelForge.apk` below and open it. If Android asks, allow your browser or file manager to install unknown apps. Needs Android 8.0 or newer on a 64-bit ARM phone.\n\n## New\n- **Draw**: tap Draw and draw on the video with a pen, marker or neon brush in any colour and size. Undo and Clear as you go; Done adds the drawing as an overlay you can move, time, animate and track.\n- **Curved text**: in Text, Style, drag Curve to bend a title into an arch or a smile.\n- **Gradient text**: pick a Gradient colour so the text fades from its colour to the second one.\n\nEach change can be undone. This is a test build.\n"
+  "sizeBytes": 27190342,
+  "notes": "Multi-select, title styles and glowing text, plus a fix for the top bar. Installs over earlier versions and keeps your projects.\n\n## Install\nOn your Android phone, download `ReelForge.apk` below and open it. If Android asks, allow your browser or file manager to install unknown apps. Needs Android 8.0 or newer on a 64-bit ARM phone.\n\n## New\n- **Select several clips**: select a clip, tap Select, then tap more clips on the timeline. Delete, Copy or Paste look acts on all of them at once.\n- **Title styles**: in Text, the Styles tab has twelve ready-made looks: neon, gold, sunset, arched and more.\n- **Glow**: in Text, Style, pick a Glow colour to make text shine.\n\n## Fixed\n- The editor's Export button and other top buttons no longer hide under the status bar.\n\nEach change can be undone. This is a test build.\n"
 }
