@@ -1,6 +1,6 @@
 {
-  "version": "0.2.18",
+  "version": "0.2.19",
   "date": "2026-12-02",
-  "sizeBytes": 27933224,
-  "notes": "Join clips and a snapping switch. Installs over earlier versions and keeps your projects.\n\n## Install\nOn your Android phone, download `ReelForge.apk` below and open it. If Android asks, allow your browser or file manager to install unknown apps. Needs Android 8.0 or newer on a 64-bit ARM phone.\n\n## New\n- **Join**: select a clip and tap Join to merge it with the next one when they are two halves of the same video, for example after a split you did not mean.\n- **Snapping switch**: the button above the timeline turns snapping on or off, so you can place clips freely when you need to.\n\nThis is a test build.\n"
+  "sizeBytes": 27936744,
+  "notes": "## ReelForge 0.2.19\n\n### New\n- **Project files.** On the home screen, open a project's menu and tap **Save project file** to save the project with all its media as one `.reelforge` file. Use it as a backup, or to finish the video on another phone.\n- **Open project file.** The new button at the top of the home screen opens a `.reelforge` file as a new project, with its own copy of the media.\n\n### Notes\n- Undo history is not included in a project file.\n- Media from opened project files is counted under Settings → Storage.\n"
 }

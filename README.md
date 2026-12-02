@@ -38,6 +38,7 @@
 - **Clip animations, freeze frame and text to speech**: zoom, slide, fade and spin in or out; freeze any frame; turn titles into a voice-over
 - **Stickers and backgrounds**: emoji stickers; blur or colour behind clips that do not fill the frame; six aspect ratios
 - **Export**: 480p to 4K, 24 to 60 fps, bitrate up to 100 Mbps, H.264 or HEVC, no watermark
+- **Project files**: save a project with all its media as one .reelforge file, as a backup or to finish it on another phone
 - **English and Bangla** interface
 
 ## Install
