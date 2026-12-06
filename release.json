@@ -1,6 +1,6 @@
 {
-  "version": "0.2.20",
+  "version": "0.2.21",
   "date": "2026-12-06",
-  "sizeBytes": 27968892,
-  "notes": "## ReelForge 0.2.20\n\n### New\n- **Update check.** ReelForge now tells you when a new version is out. It checks GitHub once a day and offers a direct download. Turn it off, or check now, in Settings.\n- **Your own canvas shape.** Aspect ratio → Custom: type any width : height from 1:3 to 3:1 (for example 2:3 or 21:9).\n- **Gesture guide.** The first time you open a project, three short pages show how to zoom the timeline, trim, move clips and add transitions. Settings → Gesture tips shows it again.\n- **Developer link.** Settings → About → Developer opens the ReelForge website.\n\n### Privacy\n- The update check sends one anonymous request to GitHub for the latest version number. Nothing about you or your device is sent. The privacy page lists it.\n"
+  "sizeBytes": 27968888,
+  "notes": "## ReelForge 0.2.21\n\n### Fixed\n- **Update check works reliably.** In 0.2.20 the check could say \"Could not reach GitHub\" when many people share one internet address (common on mobile data). It now asks github.com directly, so it works everywhere. Install this version once; from now on the app tells you about new versions itself.\n"
 }
