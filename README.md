@@ -39,6 +39,8 @@
 - **Stickers and backgrounds**: emoji stickers; blur or colour behind clips that do not fill the frame; six aspect ratios
 - **Export**: 480p to 4K, 24 to 60 fps, bitrate up to 100 Mbps, H.264 or HEVC, no watermark
 - **Project files**: save a project with all its media as one .reelforge file, as a backup or to finish it on another phone
+- **Any canvas shape**: six presets or your own ratio from 1:3 to 3:1
+- **Update check**: the app tells you when a new version is out (once a day, can be turned off)
 - **English and Bangla** interface
 
 ## Install

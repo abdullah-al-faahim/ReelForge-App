@@ -32,8 +32,8 @@
 <p>proxies, waveforms, exports), are stored only on your device. Speech recognition for captions runs on the device.</p>
 <p>Media leaves your phone only when you choose to save or share an exported video with another app.</p>
 <h2>When ReelForge connects to the internet</h2>
-<p>ReelForge uses the network only when you ask it to:</p>
-<table><tr><th>You do this</th><th>ReelForge contacts</th><th>What is sent</th></tr><tr><td>Download a caption model</td><td>huggingface.co</td><td>A request for the model file</td></tr><tr><td>Search the asset library</td><td>api.openverse.org, api.pexels.com, pixabay.com, freesound.org</td><td>Your search words, the page number and, for Pexels, Pixabay and Freesound, the API key you entered for that site</td></tr><tr><td>Look at results or use an item</td><td>The site hosting that image, video or sound</td><td>A request for that file</td></tr></table>
+<p>ReelForge uses the network only when you ask it to, and once a day to check for updates (you can turn this off):</p>
+<table><tr><th>You do this</th><th>ReelForge contacts</th><th>What is sent</th></tr><tr><td>Download a caption model</td><td>huggingface.co</td><td>A request for the model file</td></tr><tr><td>Search the asset library</td><td>api.openverse.org, api.pexels.com, pixabay.com, freesound.org</td><td>Your search words, the page number and, for Pexels, Pixabay and Freesound, the API key you entered for that site</td></tr><tr><td>Look at results or use an item</td><td>The site hosting that image, video or sound</td><td>A request for that file</td></tr><tr><td>Open the app (at most once a day, unless turned off in Settings), or tap Check for updates</td><td>api.github.com</td><td>A request for the latest ReelForge release number; nothing about you or your device</td></tr></table>
 <p>These requests carry the app name in the user agent and, like any internet request, your IP address. ReelForge</p>
 <p>does not send your name, contacts, location, media or device identifiers. Each site handles requests under its own</p>
 <p>privacy policy. API keys you enter are stored only on your device and are sent only to the site they belong to.</p>

@@ -1,6 +1,6 @@
 {
-  "version": "0.2.19",
-  "date": "2026-12-02",
-  "sizeBytes": 27936744,
-  "notes": "## ReelForge 0.2.19\n\n### New\n- **Project files.** On the home screen, open a project's menu and tap **Save project file** to save the project with all its media as one `.reelforge` file. Use it as a backup, or to finish the video on another phone.\n- **Open project file.** The new button at the top of the home screen opens a `.reelforge` file as a new project, with its own copy of the media.\n\n### Notes\n- Undo history is not included in a project file.\n- Media from opened project files is counted under Settings → Storage.\n"
+  "version": "0.2.20",
+  "date": "2026-12-06",
+  "sizeBytes": 27968892,
+  "notes": "## ReelForge 0.2.20\n\n### New\n- **Update check.** ReelForge now tells you when a new version is out. It checks GitHub once a day and offers a direct download. Turn it off, or check now, in Settings.\n- **Your own canvas shape.** Aspect ratio → Custom: type any width : height from 1:3 to 3:1 (for example 2:3 or 21:9).\n- **Gesture guide.** The first time you open a project, three short pages show how to zoom the timeline, trim, move clips and add transitions. Settings → Gesture tips shows it again.\n- **Developer link.** Settings → About → Developer opens the ReelForge website.\n\n### Privacy\n- The update check sends one anonymous request to GitHub for the latest version number. Nothing about you or your device is sent. The privacy page lists it.\n"
 }
