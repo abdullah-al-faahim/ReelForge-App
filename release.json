@@ -1,6 +1,6 @@
 {
-  "version": "0.2.22",
+  "version": "0.2.23",
   "date": "2026-12-14",
-  "sizeBytes": 27971664,
-  "notes": "## ReelForge 0.2.22\n\n### New\n- **Favourite sounds.** In Audio → Sounds or Music, tap the star on any built-in sound. Starred sounds are listed first in every project.\n- **Library items work offline.** Starring a photo, video or sound in the free library now saves it on your phone straight away (a tick shows when it is ready), so you can use it without internet.\n- **Storage per project.** Settings → Storage → By project shows how much space each project's own media take.\n"
+  "sizeBytes": 27989640,
+  "notes": "## ReelForge 0.2.23\n\n### New\n- **Punch-in.** Select a video clip, put the playhead on a strong moment and tap Punch-in. The frame freezes for a beat, zooms in fast and shakes lightly. It's a quick hook for the first seconds of a reel.\n- **One-hand quick actions.** Turn on Settings → One-hand quick actions to get Split, Delete and Undo buttons over the timeline, right where your thumb rests.\n"
 }

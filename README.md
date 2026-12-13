@@ -35,12 +35,13 @@
 - **Music tools**: beat detection, cut to the beat, ducking and loudness levelling
 - **Smart tools**: remove silences, reframe wide video to vertical, turn long videos into short highlights, 15 templates
 - **Free media library**: photos, videos, music and sounds from Openverse, Pexels, Pixabay and Freesound, with license badges and ready-to-copy credits; starred items are saved on the phone for offline use, and you can star your favourite built-in sounds
-- **Clip animations, freeze frame and text to speech**: zoom, slide, fade and spin in or out; freeze any frame; turn titles into a voice-over
+- **Clip animations, freeze frame and text to speech**: zoom, slide, fade and spin in or out; freeze any frame or punch in on it (a quick zoom with a shake for hooks); turn titles into a voice-over
 - **Stickers and backgrounds**: emoji stickers; blur or colour behind clips that do not fill the frame; six aspect ratios
 - **Export**: 480p to 4K, 24 to 60 fps, bitrate up to 100 Mbps, H.264 or HEVC, no watermark
 - **Project files**: save a project with all its media as one .reelforge file, as a backup or to finish it on another phone
 - **Any canvas shape**: six presets or your own ratio from 1:3 to 3:1
 - **Storage manager**: see how much space each project takes and clear what is safe to clear
+- **One-hand quick actions**: optional Split, Delete and Undo buttons right by your thumb
 - **Update check**: the app tells you when a new version is out (once a day, can be turned off)
 - **English and Bangla** interface
 
