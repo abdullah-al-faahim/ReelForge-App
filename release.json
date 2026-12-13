@@ -1,6 +1,6 @@
 {
-  "version": "0.2.23",
+  "version": "0.2.24",
   "date": "2026-12-14",
   "sizeBytes": 27989640,
-  "notes": "## ReelForge 0.2.23\n\n### New\n- **Punch-in.** Select a video clip, put the playhead on a strong moment and tap Punch-in. The frame freezes for a beat, zooms in fast and shakes lightly. It's a quick hook for the first seconds of a reel.\n- **One-hand quick actions.** Turn on Settings → One-hand quick actions to get Split, Delete and Undo buttons over the timeline, right where your thumb rests.\n"
+  "notes": "## ReelForge 0.2.24\n\n### Improved\n- **Delete keeps things in sync.** Deleting a shot from the main video now pulls the titles, stickers, overlays, sounds and markers after it along, so nothing drifts onto the wrong shot.\n- **Drag to the edge to scroll.** While moving a clip or trimming, hold your finger near the edge of the timeline and it scrolls for you.\n- **Smaller cache.** Preview files are kept under 4 GB; the oldest unused ones are cleared automatically.\n- **Project files keep your fonts.** A saved .reelforge file now includes the fonts you imported, so titles look the same on another phone.\n"
 }
