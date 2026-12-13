@@ -1,6 +1,6 @@
 {
-  "version": "0.2.24",
+  "version": "0.2.25",
   "date": "2026-12-14",
-  "sizeBytes": 27989640,
-  "notes": "## ReelForge 0.2.24\n\n### Improved\n- **Delete keeps things in sync.** Deleting a shot from the main video now pulls the titles, stickers, overlays, sounds and markers after it along, so nothing drifts onto the wrong shot.\n- **Drag to the edge to scroll.** While moving a clip or trimming, hold your finger near the edge of the timeline and it scrolls for you.\n- **Smaller cache.** Preview files are kept under 4 GB; the oldest unused ones are cleared automatically.\n- **Project files keep your fonts.** A saved .reelforge file now includes the fonts you imported, so titles look the same on another phone.\n"
+  "sizeBytes": 27991376,
+  "notes": "## ReelForge 0.2.25\n\n### New\n- **Copy and paste clips**: copy one clip or several (Select) and paste them at the playhead, even into another project. Titles, stickers and overlays keep their spacing; main-track clips are inserted at the nearest cut.\n- **Group clips**: in Select, group titles, stickers, overlays and sounds. Tapping one selects the whole group; moving or deleting one moves or deletes them all. Ungroup to separate them again.\n\n### Fixed\n- When the timeline tracks were scrolled, a selected clip no longer draws over the bottom of the preview.\n\nInstall: download **ReelForge.apk** below and open it on your Android phone (arm64).\n"
 }

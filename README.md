@@ -42,6 +42,7 @@
 - **Any canvas shape**: six presets or your own ratio from 1:3 to 3:1
 - **Storage manager**: see how much space each project takes and clear what is safe to clear
 - **Pro timeline**: deleting a shot pulls the titles, stickers and sounds after it along; drag clips to the edge to scroll
+- **Copy, paste and group**: copy clips and paste them at the playhead, even into another project; group titles, stickers and overlays so they move and delete together
 - **One-hand quick actions**: optional Split, Delete and Undo buttons right by your thumb
 - **Update check**: the app tells you when a new version is out (once a day, can be turned off)
 - **English and Bangla** interface
