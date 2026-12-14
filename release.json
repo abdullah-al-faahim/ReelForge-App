@@ -1,6 +1,6 @@
 {
-  "version": "0.2.25",
+  "version": "0.2.26",
   "date": "2026-12-14",
-  "sizeBytes": 27991376,
-  "notes": "## ReelForge 0.2.25\n\n### New\n- **Copy and paste clips**: copy one clip or several (Select) and paste them at the playhead, even into another project. Titles, stickers and overlays keep their spacing; main-track clips are inserted at the nearest cut.\n- **Group clips**: in Select, group titles, stickers, overlays and sounds. Tapping one selects the whole group; moving or deleting one moves or deletes them all. Ungroup to separate them again.\n\n### Fixed\n- When the timeline tracks were scrolled, a selected clip no longer draws over the bottom of the preview.\n\nInstall: download **ReelForge.apk** below and open it on your Android phone (arm64).\n"
+  "sizeBytes": 28007760,
+  "notes": "## ReelForge 0.2.26\n\n### New\n- **Animate effects**: every effect, Adjust, chroma key and mask slider now has a keyframe button (◆). Add keyframes at different moments and the setting changes smoothly between them, for example a clip that fades from dark to bright, a mask that grows, or a glitch that kicks in. While a setting has keyframes, moving its slider changes the keyframe at the playhead.\n\n### Note\n- Blur on the main video keeps one strength for the whole clip; blur on photo overlays can be animated.\n\nInstall: download **ReelForge.apk** below and open it on your Android phone (arm64).\n"
 }
