@@ -1,6 +1,6 @@
 {
-  "version": "0.2.31",
+  "version": "0.2.32",
   "date": "2026-12-14",
   "sizeBytes": 28029688,
-  "notes": "## ReelForge 0.2.31\n\n**Fix: exports stuck at 99-100%**\n- Since 0.2.27, some exports never finished and stayed at 99-100%. Fixed. Please update if an export hung for you.\n\n**Smoother transitions in the export**\n- In the exported video, the outgoing clip now keeps playing through the transition instead of freezing on its last frame, when the clip has footage left after its cut point.\n- The preview still shows the outgoing clip as a still during the transition.\n"
+  "notes": "## ReelForge 0.2.32\n\n**Steady frame rate in every export**\n- Exports now always have exactly the frame rate you pick (24 to 60 fps), even from phone videos whose frame rate drops in low light or from clips shot at a lower rate.\n- Titles and photo overlays now animate smoothly on every exported frame.\n"
 }
