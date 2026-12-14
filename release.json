@@ -1,6 +1,6 @@
 {
-  "version": "0.2.28",
+  "version": "0.2.29",
   "date": "2026-12-14",
   "sizeBytes": 28007804,
-  "notes": "## ReelForge 0.2.28\n\n**Move things right on the preview**\n- Select an overlay photo or video, a title or a sticker and pause: a frame appears around it on the preview.\n- Drag it with one finger to move it.\n- Pinch and turn with two fingers to resize and rotate it.\n- Or pull the blue corner handle to resize and rotate with one finger.\n- Each move is one undo step. If the clip has keyframes, the move sets a keyframe at the playhead.\n\nInstall: download ReelForge.apk below and open it. It installs over the previous version.\n"
+  "notes": "## ReelForge 0.2.29\n\n**Fix**\n- The paused preview now updates right after an edit or undo. Before, in projects with a video overlay, photos and titles could keep showing their old size or place (or stay visible after being removed) until you pressed play.\n\nInstall: download ReelForge.apk below and open it. It installs over the previous version.\n"
 }
