@@ -1,6 +1,6 @@
 {
-  "version": "0.2.26",
+  "version": "0.2.27",
   "date": "2026-12-14",
-  "sizeBytes": 28007760,
-  "notes": "## ReelForge 0.2.26\n\n### New\n- **Animate effects**: every effect, Adjust, chroma key and mask slider now has a keyframe button (◆). Add keyframes at different moments and the setting changes smoothly between them, for example a clip that fades from dark to bright, a mask that grows, or a glitch that kicks in. While a setting has keyframes, moving its slider changes the keyframe at the playhead.\n\n### Note\n- Blur on the main video keeps one strength for the whole clip; blur on photo overlays can be animated.\n\nInstall: download **ReelForge.apk** below and open it on your Android phone (arm64).\n"
+  "sizeBytes": 28007804,
+  "notes": "## ReelForge 0.2.27\n\n**Cleaner loud audio**\n- The master limiter is now a true-peak limiter. It catches peaks that fall between samples (the ones that still distort after the video is compressed or played on a phone speaker) and keeps the mix under -1 dBTP.\n- It looks 2 ms ahead and turns the level down smoothly before a loud hit, instead of clipping the start of it.\n- Audio stays in sync with the picture and keeps its full length.\n\nInstall: download ReelForge.apk below and open it. It installs over the previous version.\n"
 }
