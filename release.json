@@ -1,6 +1,6 @@
 {
-  "version": "0.2.32",
+  "version": "0.2.33",
   "date": "2026-12-14",
   "sizeBytes": 28029688,
-  "notes": "## ReelForge 0.2.32\n\n**Steady frame rate in every export**\n- Exports now always have exactly the frame rate you pick (24 to 60 fps), even from phone videos whose frame rate drops in low light or from clips shot at a lower rate.\n- Titles and photo overlays now animate smoothly on every exported frame.\n"
+  "notes": "## ReelForge 0.2.33\n\n**Fix: videos without sound as overlays**\n- Adding a video that has no sound (a screen recording, many stock clips) as a video overlay made export fail with \"This device could not encode the video\" and left the preview black. Such videos now work; they are simply silent.\n"
 }
