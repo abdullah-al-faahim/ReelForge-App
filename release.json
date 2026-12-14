@@ -1,6 +1,6 @@
 {
-  "version": "0.2.36",
-  "date": "2026-12-14",
-  "sizeBytes": 28029688,
-  "notes": "## ReelForge 0.2.36\n\n**AV1 export**\n- On phones with a hardware AV1 encoder (for example recent Pixel and Samsung flagships), export can now use AV1: smaller files at the same quality. The codec choice only lists codecs your phone can encode.\n"
+  "version": "0.2.37",
+  "date": "2026-12-15",
+  "sizeBytes": 28054468,
+  "notes": "## Batch export\n\n- Export several projects in one go: long-press a project on Home (or tap **…** → **Select**), pick more, then tap **Export**.\n- Every selected project uses your saved export settings. The batch screen shows each project's progress, with share on finished ones and retry on failed or cancelled ones, plus **Cancel all**.\n- Exports now run one at a time; a queued export shows **Waiting to export** and can still be cancelled.\n\n## Fixes\n\n- A saved codec this phone cannot encode (for example AV1 on a phone without a hardware AV1 encoder) now falls back to H.264 instead of using a very slow software encoder.\n"
 }
