@@ -1,6 +1,6 @@
 {
-  "version": "0.2.34",
+  "version": "0.2.35",
   "date": "2026-12-14",
   "sizeBytes": 28029688,
-  "notes": "## ReelForge 0.2.34\n\n**Clean audio at cuts**\n- Cuts no longer click: each clip's sound fades in and out over a few milliseconds. Split clips still play seamlessly across the split.\n- Transitions crossfade the sound in the export: the outgoing clip's sound fades out smoothly under the incoming clip instead of stopping at the cut.\n"
+  "notes": "## ReelForge 0.2.35\n\n**Fix: sound out of sync after many cuts**\n- In exports, the sound fell a little further behind the picture at every cut (about 12 ms each), so fast-cut reels ended up visibly out of lip sync (about a quarter of a second after 24 cuts). Sound now stays in sync no matter how many cuts there are.\n"
 }
