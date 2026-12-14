@@ -1,6 +1,6 @@
 {
-  "version": "0.2.38",
+  "version": "0.2.39",
   "date": "2026-12-15",
-  "sizeBytes": 28074860,
-  "notes": "## Auto B-roll\n\n- **Captions → B-roll** suggests stock clips that match what you say. It picks one keyword per caption (English and Bangla), at most one suggestion every 4 seconds.\n- Each suggestion shows matching free stock videos and photos. Edit the keyword to search again, then tap a result to place it. **Add all** places the first result everywhere at once.\n- B-roll fills the frame, is muted so your voice stays, sits under your captions so they stay readable, and keeps the stock credit. Tapping another result replaces it; undo removes it in one step.\n- Videos come from Pexels and Pixabay when you add their free keys in Settings; photos from Openverse work without a key.\n"
+  "sizeBytes": 28092188,
+  "notes": "## What's new\n- **Adjustment layers**: tap **Adjust layer** in the toolbar to add a layer that applies a filter, Adjust settings or effects to everything beneath it (video, video overlays, photos) for as long as the layer lasts. Titles and captions keep their look. Trim, move, split, copy and keyframe it like any clip.\n\n## Fixes\n- Pressing play at the very start sometimes did nothing until you moved the playhead. Playback now starts every time.\n"
 }
