@@ -1,6 +1,6 @@
 {
-  "version": "0.2.27",
+  "version": "0.2.28",
   "date": "2026-12-14",
   "sizeBytes": 28007804,
-  "notes": "## ReelForge 0.2.27\n\n**Cleaner loud audio**\n- The master limiter is now a true-peak limiter. It catches peaks that fall between samples (the ones that still distort after the video is compressed or played on a phone speaker) and keeps the mix under -1 dBTP.\n- It looks 2 ms ahead and turns the level down smoothly before a loud hit, instead of clipping the start of it.\n- Audio stays in sync with the picture and keeps its full length.\n\nInstall: download ReelForge.apk below and open it. It installs over the previous version.\n"
+  "notes": "## ReelForge 0.2.28\n\n**Move things right on the preview**\n- Select an overlay photo or video, a title or a sticker and pause: a frame appears around it on the preview.\n- Drag it with one finger to move it.\n- Pinch and turn with two fingers to resize and rotate it.\n- Or pull the blue corner handle to resize and rotate with one finger.\n- Each move is one undo step. If the clip has keyframes, the move sets a keyframe at the playhead.\n\nInstall: download ReelForge.apk below and open it. It installs over the previous version.\n"
 }
