@@ -33,7 +33,7 @@
 - **Transitions at every cut**: tap the button on a cut to pick its transition
 - **Captions on the phone**: automatic captions in English, Bangla and many more languages; animated, curved, glowing and gradient text with ready-made styles and your own fonts and Bangla fonts; .srt and .vtt export
 - **Music tools**: beat detection, cut to the beat, ducking, loudness levelling and a true-peak limiter
-- **Smart tools**: remove silences, reframe wide video to vertical, turn long videos into short highlights, 15 templates
+- **Smart tools**: remove silences, reframe wide video to vertical, turn long videos into short highlights, 15 templates plus your own, saved from a project and shared as a file
 - **Free media library**: photos, videos, music and sounds from Openverse, Pexels, Pixabay and Freesound, with license badges and ready-to-copy credits; starred items are saved on the phone for offline use, and you can star your favourite built-in sounds
 - **Clip animations, freeze frame and text to speech**: zoom, slide, fade and spin in or out; freeze any frame or punch in on it (a quick zoom with a shake for hooks); turn titles into a voice-over
 - **Stickers and backgrounds**: emoji stickers; blur or colour behind clips that do not fill the frame; six aspect ratios

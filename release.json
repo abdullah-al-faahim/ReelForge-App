@@ -1,6 +1,6 @@
 {
-  "version": "0.2.29",
+  "version": "0.2.30",
   "date": "2026-12-14",
-  "sizeBytes": 28007804,
-  "notes": "## ReelForge 0.2.29\n\n**Fix**\n- The paused preview now updates right after an edit or undo. Before, in projects with a video overlay, photos and titles could keep showing their old size or place (or stay visible after being removed) until you pressed play.\n\nInstall: download ReelForge.apk below and open it. It installs over the previous version.\n"
+  "sizeBytes": 28029688,
+  "notes": "## ReelForge 0.2.30\n\n**Your own templates**\n- **Save as template** (Templates tab) turns the open project into a reusable recipe: clip lengths, transitions, effects and filters, the title's look and timing, and the bundled music. Your media and your title words are not saved.\n- **Share** a template as a `.reelforge-template.json` file and **Import** templates from others.\n- Imported files are checked strictly; anything that is not a ReelForge template is refused.\n"
 }
