@@ -1,6 +1,6 @@
 {
-  "version": "0.2.37",
+  "version": "0.2.38",
   "date": "2026-12-15",
-  "sizeBytes": 28054468,
-  "notes": "## Batch export\n\n- Export several projects in one go: long-press a project on Home (or tap **…** → **Select**), pick more, then tap **Export**.\n- Every selected project uses your saved export settings. The batch screen shows each project's progress, with share on finished ones and retry on failed or cancelled ones, plus **Cancel all**.\n- Exports now run one at a time; a queued export shows **Waiting to export** and can still be cancelled.\n\n## Fixes\n\n- A saved codec this phone cannot encode (for example AV1 on a phone without a hardware AV1 encoder) now falls back to H.264 instead of using a very slow software encoder.\n"
+  "sizeBytes": 28074860,
+  "notes": "## Auto B-roll\n\n- **Captions → B-roll** suggests stock clips that match what you say. It picks one keyword per caption (English and Bangla), at most one suggestion every 4 seconds.\n- Each suggestion shows matching free stock videos and photos. Edit the keyword to search again, then tap a result to place it. **Add all** places the first result everywhere at once.\n- B-roll fills the frame, is muted so your voice stays, sits under your captions so they stay readable, and keeps the stock credit. Tapping another result replaces it; undo removes it in one step.\n- Videos come from Pexels and Pixabay when you add their free keys in Settings; photos from Openverse work without a key.\n"
 }
