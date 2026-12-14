@@ -1,6 +1,6 @@
 {
-  "version": "0.2.35",
+  "version": "0.2.36",
   "date": "2026-12-14",
   "sizeBytes": 28029688,
-  "notes": "## ReelForge 0.2.35\n\n**Fix: sound out of sync after many cuts**\n- In exports, the sound fell a little further behind the picture at every cut (about 12 ms each), so fast-cut reels ended up visibly out of lip sync (about a quarter of a second after 24 cuts). Sound now stays in sync no matter how many cuts there are.\n"
+  "notes": "## ReelForge 0.2.36\n\n**AV1 export**\n- On phones with a hardware AV1 encoder (for example recent Pixel and Samsung flagships), export can now use AV1: smaller files at the same quality. The codec choice only lists codecs your phone can encode.\n"
 }
