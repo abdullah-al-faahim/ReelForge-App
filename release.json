@@ -1,6 +1,6 @@
 {
-  "version": "0.2.30",
+  "version": "0.2.31",
   "date": "2026-12-14",
   "sizeBytes": 28029688,
-  "notes": "## ReelForge 0.2.30\n\n**Your own templates**\n- **Save as template** (Templates tab) turns the open project into a reusable recipe: clip lengths, transitions, effects and filters, the title's look and timing, and the bundled music. Your media and your title words are not saved.\n- **Share** a template as a `.reelforge-template.json` file and **Import** templates from others.\n- Imported files are checked strictly; anything that is not a ReelForge template is refused.\n"
+  "notes": "## ReelForge 0.2.31\n\n**Fix: exports stuck at 99-100%**\n- Since 0.2.27, some exports never finished and stayed at 99-100%. Fixed. Please update if an export hung for you.\n\n**Smoother transitions in the export**\n- In the exported video, the outgoing clip now keeps playing through the transition instead of freezing on its last frame, when the clip has footage left after its cut point.\n- The preview still shows the outgoing clip as a still during the transition.\n"
 }
