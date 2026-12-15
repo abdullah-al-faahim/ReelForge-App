@@ -1,6 +1,6 @@
 {
-  "version": "0.2.45",
-  "date": "2026-12-15",
-  "sizeBytes": 28163080,
-  "notes": "## What's new\n\n- **Motion blur**: clips that slide, zoom or spin (keyframes or in/out animations) now smear naturally along their movement, like a real camera shutter. Turn it on with the **Motion blur** switch in the Animation panel, or add it from Effects and set the Amount. Still frames are left untouched.\n"
+  "version": "0.2.46",
+  "date": "2026-12-16",
+  "sizeBytes": 28164868,
+  "notes": "## Smooth slow motion\n\nSlowed-down clips no longer stutter. In the Speed panel, pick **Smooth slow-mo** for a video clip:\n\n- **Frame blend**: mixes neighbouring frames for soft, fluid motion.\n- **Optical flow**: tracks how the picture moves and draws the in-between frames, so moving things stay sharp.\n\nIt works with plain slow speeds (0.25x, 0.5x) and with speed curves. The preview shows the frame blend; the export uses the mode you picked.\n\nThe Speed panel now scrolls when its options don't fit.\n"
 }
