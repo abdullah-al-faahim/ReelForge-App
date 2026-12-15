@@ -1,6 +1,6 @@
 {
-  "version": "0.2.39",
+  "version": "0.2.40",
   "date": "2026-12-15",
-  "sizeBytes": 28092188,
-  "notes": "## What's new\n- **Adjustment layers**: tap **Adjust layer** in the toolbar to add a layer that applies a filter, Adjust settings or effects to everything beneath it (video, video overlays, photos) for as long as the layer lasts. Titles and captions keep their look. Trim, move, split, copy and keyframe it like any clip.\n\n## Fixes\n- Pressing play at the very start sometimes did nothing until you moved the playhead. Playback now starts every time.\n"
+  "sizeBytes": 28117640,
+  "notes": "## What's new\n\n- **Colour wheels**: a new Color tab under Effects has Shadows, Midtones and Highlights wheels with a Level slider each. Drag a wheel to tint that part of the picture; double-tap it to reset.\n- **HSL**: change the hue, saturation and luminance of eight colour bands (red to magenta) without touching the rest of the picture.\n- **Video scopes**: the new chart button by the play controls shows an RGB histogram, luma waveform, RGB parade or vectorscope over the preview. Tap the scope to switch.\n- The colour tools work on clips, photo overlays and adjustment layers. They update live while you drag, can be keyframed, and look the same in the export.\n"
 }

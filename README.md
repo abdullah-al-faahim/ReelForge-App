@@ -44,6 +44,7 @@
 - **Pro timeline**: deleting a shot pulls the titles, stickers and sounds after it along; drag clips to the edge to scroll
 - **Copy, paste and group**: copy clips and paste them at the playhead, even into another project; group titles, stickers and overlays so they move and delete together
 - **Animate effects**: keyframe any effect, colour adjustment, chroma key or mask setting so it changes over time
+- **Colour grading**: colour wheels, HSL controls for eight hue bands and live video scopes
 - **Move on the preview**: drag an overlay, title or sticker on the preview to move it, pinch or turn with two fingers, or pull the corner handle to resize and rotate
 - **One-hand quick actions**: optional Split, Delete and Undo buttons right by your thumb
 - **Update check**: the app tells you when a new version is out (once a day, can be turned off)
