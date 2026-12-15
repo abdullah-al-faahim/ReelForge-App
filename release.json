@@ -1,6 +1,6 @@
 {
-  "version": "0.2.43",
+  "version": "0.2.44",
   "date": "2026-12-15",
-  "sizeBytes": 28144132,
-  "notes": "## What's new\n\n- **Compound clips**: pick two or more neighbouring clips on the main track (Select), tap **Compound**, and they become one clip you can trim, split, speed up, colour grade or animate as a whole.\n- **Break apart** gives back the original clips at any time. Compounds can contain other compounds.\n"
+  "sizeBytes": 28146240,
+  "notes": "## What's new\n\n- **Translated captions**: in Auto captions, choose **Captions in: English** to get English subtitles for speech in any language Whisper knows.\n- **Bilingual captions**: choose **Both** to show the spoken line with its word highlight and the English line under it. Subtitle files (SRT, VTT) include both lines.\n"
 }
