@@ -1,6 +1,6 @@
 {
-  "version": "0.2.44",
+  "version": "0.2.45",
   "date": "2026-12-15",
-  "sizeBytes": 28146240,
-  "notes": "## What's new\n\n- **Translated captions**: in Auto captions, choose **Captions in: English** to get English subtitles for speech in any language Whisper knows.\n- **Bilingual captions**: choose **Both** to show the spoken line with its word highlight and the English line under it. Subtitle files (SRT, VTT) include both lines.\n"
+  "sizeBytes": 28163080,
+  "notes": "## What's new\n\n- **Motion blur**: clips that slide, zoom or spin (keyframes or in/out animations) now smear naturally along their movement, like a real camera shutter. Turn it on with the **Motion blur** switch in the Animation panel, or add it from Effects and set the Amount. Still frames are left untouched.\n"
 }
