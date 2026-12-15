@@ -1,6 +1,6 @@
 {
-  "version": "0.2.40",
+  "version": "0.2.41",
   "date": "2026-12-15",
-  "sizeBytes": 28117640,
-  "notes": "## What's new\n\n- **Colour wheels**: a new Color tab under Effects has Shadows, Midtones and Highlights wheels with a Level slider each. Drag a wheel to tint that part of the picture; double-tap it to reset.\n- **HSL**: change the hue, saturation and luminance of eight colour bands (red to magenta) without touching the rest of the picture.\n- **Video scopes**: the new chart button by the play controls shows an RGB histogram, luma waveform, RGB parade or vectorscope over the preview. Tap the scope to switch.\n- The colour tools work on clips, photo overlays and adjustment layers. They update live while you drag, can be keyframed, and look the same in the export.\n"
+  "sizeBytes": 28119696,
+  "notes": "## What's new\n\n- **RGB curves**: the Color tab now has Master, Red, Green and Blue curves. Drag a point up or down to brighten, darken or tint that part of the picture; double-tap a point to reset it. Curves can be keyframed and work on clips, photo overlays and adjustment layers.\n\n## Fixed\n\n- The time under the preview now shows the total length with tenths (for example 0:08.7 / 0:08.7). It used to round the total down, so the playhead looked like it went past the end.\n"
 }
