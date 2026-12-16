@@ -1,6 +1,6 @@
 {
-  "version": "0.2.46",
+  "version": "0.2.47",
   "date": "2026-12-16",
   "sizeBytes": 28164868,
-  "notes": "## Smooth slow motion\n\nSlowed-down clips no longer stutter. In the Speed panel, pick **Smooth slow-mo** for a video clip:\n\n- **Frame blend**: mixes neighbouring frames for soft, fluid motion.\n- **Optical flow**: tracks how the picture moves and draws the in-between frames, so moving things stay sharp.\n\nIt works with plain slow speeds (0.25x, 0.5x) and with speed curves. The preview shows the frame blend; the export uses the mode you picked.\n\nThe Speed panel now scrolls when its options don't fit.\n"
+  "notes": "## Fixed\n- Exported videos no longer end with 40 to 70 ms of missing sound at the end. The sound track now lasts as long as the picture, so videos loop cleanly and line up when joined in other apps.\n- Compound clips no longer lose the end of their sound.\n"
 }
