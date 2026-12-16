@@ -1,6 +1,6 @@
 {
-  "version": "0.2.48",
+  "version": "0.2.49",
   "date": "2026-12-16",
   "sizeBytes": 28170964,
-  "notes": "## New\n- **Trim tool** (select a clip, then Trim) with pro edits that keep your video's length:\n  - **Slip**: shows another part of the clip in the same place.\n  - **Roll**: moves the cut between this clip and the next one.\n  - **Slide**: moves the clip between its neighbours.\n- Each edit has a slider and one-frame steps.\n"
+  "notes": "## ReelForge 0.2.49\n\n**Detached sound stays in sync with trim edits**\n- Slip, Roll and Slide (in the Trim tool) now move a clip's detached sound together with its video, so speech and picture stay in sync.\n- If moving the sound would push it over other audio, the sound is left where it was and the video edit still applies.\n- One undo step restores both picture and sound.\n"
 }
