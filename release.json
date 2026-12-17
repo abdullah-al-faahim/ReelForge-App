@@ -1,6 +1,6 @@
 {
-  "version": "0.2.50",
+  "version": "0.2.51",
   "date": "2026-12-17",
-  "sizeBytes": 28189172,
-  "notes": "## ReelForge 0.2.50\n\n**J and L cuts**\n- New **Sound cut (J/L)** row in the Trim tool: move only the sound cut between a clip and the next one while the picture cut stays.\n- Earlier than the picture cut, the next clip's sound starts first (J cut, for example a voice that leads into the next shot); later, this clip's sound runs on (L cut).\n- Sound still attached to the clips is detached for you, and the whole edit is one undo step.\n"
+  "sizeBytes": 28190960,
+  "notes": "## ReelForge 0.2.51\n\n**Edit by text**\n- After auto-captions, open Captions and tap **Edit by text**: your video reads as a transcript.\n- Tap the words you want gone, then **Cut**: their time is removed from the picture, sound, overlays and captions together, in one undo step.\n- Short pauses after a cut word go with it, so no silent gap is left behind.\n\n**Fix**\n- Words that captions timed with no length were dropped whenever a caption was split or cut.\n"
 }
