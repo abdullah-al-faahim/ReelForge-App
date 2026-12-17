@@ -1,6 +1,6 @@
 {
-  "version": "0.2.49",
-  "date": "2026-12-16",
-  "sizeBytes": 28170964,
-  "notes": "## ReelForge 0.2.49\n\n**Detached sound stays in sync with trim edits**\n- Slip, Roll and Slide (in the Trim tool) now move a clip's detached sound together with its video, so speech and picture stay in sync.\n- If moving the sound would push it over other audio, the sound is left where it was and the video edit still applies.\n- One undo step restores both picture and sound.\n"
+  "version": "0.2.50",
+  "date": "2026-12-17",
+  "sizeBytes": 28189172,
+  "notes": "## ReelForge 0.2.50\n\n**J and L cuts**\n- New **Sound cut (J/L)** row in the Trim tool: move only the sound cut between a clip and the next one while the picture cut stays.\n- Earlier than the picture cut, the next clip's sound starts first (J cut, for example a voice that leads into the next shot); later, this clip's sound runs on (L cut).\n- Sound still attached to the clips is detached for you, and the whole edit is one undo step.\n"
 }
