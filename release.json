@@ -1,6 +1,6 @@
 {
-  "version": "0.2.58",
+  "version": "0.2.59",
   "date": "2026-12-18",
-  "sizeBytes": 28219172,
-  "notes": "## ReelForge 0.2.58\n\n- **Combo animations** (clip → Animation → Combo): a slow Ken Burns move across the whole clip, great for photo slideshows and static shots. Choose Zoom in, Zoom out, Pan left, Pan right, Pan up or Pan down. The move is made of ordinary keyframes, so you can fine-tune it afterwards, and None removes it.\n"
+  "sizeBytes": 28220460,
+  "notes": "## ReelForge 0.2.59\n\n- **Frame effect** (Filters → Effects → Frame): give a clip rounded corners and a border, perfect for picture-in-picture overlays. Sliders: Border (thickness), Corners (roundness) and Brightness (border from black to white). The frame follows the picture itself, even when it is fitted inside a different canvas shape, and outside the corners you see what is underneath.\n"
 }
