@@ -1,6 +1,6 @@
 {
-  "version": "0.2.54",
+  "version": "0.2.55",
   "date": "2026-12-18",
-  "sizeBytes": 28214772,
-  "notes": "## Easier to see\n\n- The editor is now dark grey instead of pure black, so your video's black bars and dark scenes stand out from the screen around them.\n- Changing the aspect ratio now shows the new frame right away. Before, the preview stayed black (or showed the old frame) until you pressed Play.\n\n## Denoise\n\n- New **Denoise** effect (Effects tab) reduces grain and colour noise in dim or phone footage while keeping edges sharp. Two sliders: Amount (grain) and Color noise.\n"
+  "sizeBytes": 28216088,
+  "notes": "## ReelForge 0.2.55\n\n**New lens effects** (Filters → Effects):\n\n- **Glow**: bright areas such as lights, sky and highlights spill soft light around them. Sliders: Amount, Threshold (how bright a spot must be to glow), Size (how far the glow spreads).\n- **Tilt-shift**: the miniature look. A horizontal band stays sharp while everything above and below it blurs, and colours get a little richer. Sliders: Amount, Position Y and Size of the sharp band.\n\nBoth work in preview and export and can be keyframed like other effects.\n"
 }
