@@ -1,6 +1,6 @@
 {
-  "version": "0.2.59",
+  "version": "0.2.60",
   "date": "2026-12-18",
   "sizeBytes": 28220460,
-  "notes": "## ReelForge 0.2.59\n\n- **Frame effect** (Filters → Effects → Frame): give a clip rounded corners and a border, perfect for picture-in-picture overlays. Sliders: Border (thickness), Corners (roundness) and Brightness (border from black to white). The frame follows the picture itself, even when it is fitted inside a different canvas shape, and outside the corners you see what is underneath.\n"
+  "notes": "## ReelForge 0.2.60\n\n- **Fix:** after changing the aspect ratio (or undoing a change) while paused, the preview could show the picture too small, off-centre, or from the previous clip until you pressed play. It now redraws the right frame at the right size.\n"
 }
