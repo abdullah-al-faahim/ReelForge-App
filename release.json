@@ -1,6 +1,6 @@
 {
-  "version": "0.2.55",
+  "version": "0.2.56",
   "date": "2026-12-18",
   "sizeBytes": 28216088,
-  "notes": "## ReelForge 0.2.55\n\n**New lens effects** (Filters → Effects):\n\n- **Glow**: bright areas such as lights, sky and highlights spill soft light around them. Sliders: Amount, Threshold (how bright a spot must be to glow), Size (how far the glow spreads).\n- **Tilt-shift**: the miniature look. A horizontal band stays sharp while everything above and below it blurs, and colours get a little richer. Sliders: Amount, Position Y and Size of the sharp band.\n\nBoth work in preview and export and can be keyframed like other effects.\n"
+  "notes": "## ReelForge 0.2.56\n\n- **Canvas follows your first clip**: a new project now takes the shape of the first video or photo you add. A landscape video gives a 16:9 project with no black bars, a square photo gives 1:1, and phone videos that are almost 9:16 snap to 9:16. You can still pick any ratio in Aspect ratio afterwards.\n"
 }

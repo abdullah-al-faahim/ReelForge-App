@@ -40,7 +40,7 @@
 - **Stickers and backgrounds**: emoji stickers; blur or colour behind clips that do not fill the frame; six aspect ratios
 - **Export**: 480p to 4K, 24 to 60 fps at a steady frame rate (even from variable-rate phone video), bitrate up to 100 Mbps, H.264, HEVC or AV1 (on phones with an AV1 encoder), batch export of several projects at once, no watermark
 - **Project files**: save a project with all its media as one .reelforge file, as a backup or to finish it on another phone
-- **Any canvas shape**: six presets or your own ratio from 1:3 to 3:1
+- **Any canvas shape**: the project takes the shape of the first clip you add; six presets or your own ratio from 1:3 to 3:1
 - **Storage manager**: see how much space each project takes and clear what is safe to clear
 - **Pro timeline**: deleting a shot pulls the titles, stickers and sounds after it along; drag clips to the edge to scroll
 - **Copy, paste and group**: copy clips and paste them at the playhead, even into another project; group titles, stickers and overlays so they move and delete together
