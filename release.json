@@ -1,6 +1,6 @@
 {
-  "version": "0.2.51",
-  "date": "2026-12-17",
-  "sizeBytes": 28190960,
-  "notes": "## ReelForge 0.2.51\n\n**Edit by text**\n- After auto-captions, open Captions and tap **Edit by text**: your video reads as a transcript.\n- Tap the words you want gone, then **Cut**: their time is removed from the picture, sound, overlays and captions together, in one undo step.\n- Short pauses after a cut word go with it, so no silent gap is left behind.\n\n**Fix**\n- Words that captions timed with no length were dropped whenever a caption was split or cut.\n"
+  "version": "0.2.52",
+  "date": "2026-12-18",
+  "sizeBytes": 28194324,
+  "notes": "## Color match\n\n- New **Match color** tool in the clip toolbar for photo and video clips. Pick another clip on the timeline and this clip takes its colors: brightness, contrast, colorfulness, warmth and tint. The other clip is matched as it looks on screen, including its own Adjust settings.\n- It sets the clip's Adjust values, so you can fine-tune the result afterwards. One undo step.\n\n## Fixes\n\n- Auto enhance now measures the exact frames of a clip instead of the nearest keyframe, so it reads long clips more accurately.\n"
 }
