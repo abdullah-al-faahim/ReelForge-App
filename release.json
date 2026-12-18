@@ -1,6 +1,6 @@
 {
-  "version": "0.2.53",
+  "version": "0.2.54",
   "date": "2026-12-18",
-  "sizeBytes": 28213868,
-  "notes": "## New export screen\n\n- Your video's cover now sits in the middle of the export screen, with the progress drawn as a colourful ring around its edge and a large percentage on top.\n- When the video is saved, the ring turns green and a check mark pops in. If the export fails, the ring turns red.\n- Share is now a large button, with your installed apps listed under it.\n\n## Split scenes\n\n- New **Split scenes** tool in the clip toolbar for video clips. It finds every hard cut in the clip (for example in a video that was already edited) and splits the clip there, together with its detached sound. One undo step.\n- A 25-second 1080p clip is scanned in a few seconds.\n"
+  "sizeBytes": 28214772,
+  "notes": "## Easier to see\n\n- The editor is now dark grey instead of pure black, so your video's black bars and dark scenes stand out from the screen around them.\n- Changing the aspect ratio now shows the new frame right away. Before, the preview stayed black (or showed the old frame) until you pressed Play.\n\n## Denoise\n\n- New **Denoise** effect (Effects tab) reduces grain and colour noise in dim or phone footage while keeping edges sharp. Two sliders: Amount (grain) and Color noise.\n"
 }
