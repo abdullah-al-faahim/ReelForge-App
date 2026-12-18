@@ -1,6 +1,6 @@
 {
-  "version": "0.2.60",
-  "date": "2026-12-18",
-  "sizeBytes": 28220460,
-  "notes": "## ReelForge 0.2.60\n\n- **Fix:** after changing the aspect ratio (or undoing a change) while paused, the preview could show the picture too small, off-centre, or from the previous clip until you pressed play. It now redraws the right frame at the right size.\n"
+  "version": "0.2.61",
+  "date": "2026-12-19",
+  "sizeBytes": 28222044,
+  "notes": "## ReelForge 0.2.61\n\n- **Mosaic** (Effects tab): hide faces, number plates or screens behind an oval of blocks. Move it with X, Y and Size, and keyframe it like any effect.\n- **Track face**: on a video clip, tap Track face under the Mosaic sliders and the mosaic follows the main face through the clip. It works best on faces looking towards the camera; check the result and adjust by hand if needed.\n"
 }
