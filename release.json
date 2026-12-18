@@ -1,6 +1,6 @@
 {
-  "version": "0.2.52",
+  "version": "0.2.53",
   "date": "2026-12-18",
-  "sizeBytes": 28194324,
-  "notes": "## Color match\n\n- New **Match color** tool in the clip toolbar for photo and video clips. Pick another clip on the timeline and this clip takes its colors: brightness, contrast, colorfulness, warmth and tint. The other clip is matched as it looks on screen, including its own Adjust settings.\n- It sets the clip's Adjust values, so you can fine-tune the result afterwards. One undo step.\n\n## Fixes\n\n- Auto enhance now measures the exact frames of a clip instead of the nearest keyframe, so it reads long clips more accurately.\n"
+  "sizeBytes": 28213868,
+  "notes": "## New export screen\n\n- Your video's cover now sits in the middle of the export screen, with the progress drawn as a colourful ring around its edge and a large percentage on top.\n- When the video is saved, the ring turns green and a check mark pops in. If the export fails, the ring turns red.\n- Share is now a large button, with your installed apps listed under it.\n\n## Split scenes\n\n- New **Split scenes** tool in the clip toolbar for video clips. It finds every hard cut in the clip (for example in a video that was already edited) and splits the clip there, together with its detached sound. One undo step.\n- A 25-second 1080p clip is scanned in a few seconds.\n"
 }
