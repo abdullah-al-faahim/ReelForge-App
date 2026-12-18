@@ -1,6 +1,6 @@
 {
-  "version": "0.2.61",
+  "version": "0.2.62",
   "date": "2026-12-19",
   "sizeBytes": 28222044,
-  "notes": "## ReelForge 0.2.61\n\n- **Mosaic** (Effects tab): hide faces, number plates or screens behind an oval of blocks. Move it with X, Y and Size, and keyframe it like any effect.\n- **Track face**: on a video clip, tap Track face under the Mosaic sliders and the mosaic follows the main face through the clip. It works best on faces looking towards the camera; check the result and adjust by hand if needed.\n"
+  "notes": "## ReelForge 0.2.62\n\n- **See it before you pick it**: every filter, video effect, mask shape and transition now shows a small preview made from your own clip. Moving effects and transitions play as short loops, so you can compare them before choosing.\n"
 }
