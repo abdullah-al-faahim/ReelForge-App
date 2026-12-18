@@ -1,6 +1,6 @@
 {
-  "version": "0.2.56",
+  "version": "0.2.57",
   "date": "2026-12-18",
-  "sizeBytes": 28216088,
-  "notes": "## ReelForge 0.2.56\n\n- **Canvas follows your first clip**: a new project now takes the shape of the first video or photo you add. A landscape video gives a 16:9 project with no black bars, a square photo gives 1:1, and phone videos that are almost 9:16 snap to 9:16. You can still pick any ratio in Aspect ratio afterwards.\n"
+  "sizeBytes": 28216936,
+  "notes": "## ReelForge 0.2.57\n\n- **New mask shapes** (Filters → Key & mask → Mask): **Mirror** keeps a straight band of the picture (move, rotate and resize it to make letterbox or diagonal strips), and **Star** cuts the picture into a five-pointed star. Feather, invert and keyframes work as with the other shapes.\n"
 }
