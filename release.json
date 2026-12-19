@@ -1,6 +1,6 @@
 {
-  "version": "0.2.66",
+  "version": "0.2.67",
   "date": "2026-12-19",
-  "sizeBytes": 28477141,
-  "notes": "## ReelForge 0.2.66\n\n- **Sound wave sticker**: Stickers → Sound wave adds a row of bars that move with your video's sound, great for podcasts, interviews and music clips. Change its colour, size and position like any sticker.\n"
+  "sizeBytes": 28481889,
+  "notes": "## ReelForge 0.2.67\n\n- **More text animations**: new In and Out animations Zoom, Slide down, Slide left, Slide right, Spin, Drop and Stretch, and new loops Bounce, Float, Swing, Blink and Heartbeat. Find them in Text → Motion.\n"
 }

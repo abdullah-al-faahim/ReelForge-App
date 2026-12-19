@@ -32,7 +32,7 @@
 - **Separate sound**: detach a clip's audio onto its own track, add music, sound effects, voice-over, or the sound of another video
 - **Transitions at every cut**: tap the button on a cut to pick its transition; in the export both clips keep moving and their sound crossfades through it; cuts never click
 - **Motion blur**: shutter-style blur follows keyframed movement and clip animations on main-track clips and video overlays
-- **Captions on the phone**: automatic captions in English, Bangla and many more languages; show spoken and English captions together; animated, curved, glowing and gradient text with ready-made styles and your own fonts and Bangla fonts; .srt and .vtt export; B-roll suggestions that match free stock clips to what you say
+- **Captions on the phone**: automatic captions in English, Bangla and many more languages; show spoken and English captions together; animated text (13 entrances and exits such as zoom, spin, drop and stretch, and 7 loops such as heartbeat, swing and float), curved, glowing and gradient text with ready-made styles and your own fonts and Bangla fonts; .srt and .vtt export; B-roll suggestions that match free stock clips to what you say
 - **Music tools**: beat detection, cut to the beat, ducking, loudness levelling and a true-peak limiter
 - **Smart tools**: remove silences, reframe wide video to vertical, turn long videos into short highlights, 15 templates plus your own, saved from a project and shared as a file
 - **Free media library**: photos, videos, music and sounds from Openverse, Pexels, Pixabay and Freesound, with license badges and ready-to-copy credits; starred items are saved on the phone for offline use, and you can star your favourite built-in sounds
