@@ -1,6 +1,6 @@
 {
-  "version": "0.2.72",
+  "version": "0.2.73",
   "date": "2026-12-19",
   "sizeBytes": 28608367,
-  "notes": "## ReelForge 0.2.72\n\n- **Fixed: playback sometimes stopped by itself.** When the preview hesitated at more than one cut during a single play, the app reloaded the player and then stopped playback, so the timeline froze and the button went back to Play. Each hesitation is now handled on its own and playback carries on to the end.\n- **Transitions keep the clip's look.** During the 63 library transitions (cube, page curl, heart and the rest), the outgoing clip now keeps its effects, filters and keyframed look in the export instead of briefly showing the plain picture.\n"
+  "notes": "## ReelForge 0.2.73\n\n- **Smoother preview at cuts.** Playback used to hold for a few seconds just before a cut, most often when playing a project again. That hold came from a frame cache inside the video engine; it is turned off, so the preview now runs through cuts.\n- Moving a slider while the preview is paused still updates the picture live.\n"
 }
