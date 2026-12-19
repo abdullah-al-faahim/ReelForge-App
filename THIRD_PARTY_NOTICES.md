@@ -22,6 +22,12 @@ Hind Siliguri, Noto Sans Bengali, Noto Serif Bengali, Anek Bangla, Baloo Da 2, T
 
 63 transition shaders from **gl-transitions** (https://github.com/gl-transitions/gl-transitions), each by the author named in its file header. MIT License, Copyright (c) 2017-present gl-transitions contributors; "Page curl" (InvertedPageCurl) is by Hewlett-Packard under the BSD 3-Clause License. The files are shipped unchanged with their license headers.
 
+## Effects
+
+Sketch, Cartoon, Oil paint, Emboss, Posterize and Crosshatch are adapted from **GPUImage** (https://github.com/BradLarson/GPUImage), BSD 3-Clause License, Copyright (c) 2012, Brad Larson, Ben Cochran, Hugues Lismonde, Keitaroh Kobayashi, Alaric Cole, Matthew Clark, Jacob Gundersen, Chris Williams. All rights reserved. Redistribution and use in source and binary forms, with or without modification, are permitted provided that the following conditions are met: redistributions of source code must retain the above copyright notice, this list of conditions and the following disclaimer; redistributions in binary form must reproduce the above copyright notice, this list of conditions and the following disclaimer in the documentation and/or other materials provided with the distribution; neither the name of the GPUImage framework nor the names of its contributors may be used to endorse or promote products derived from this software without specific prior written permission. THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+Halftone, Hexagons, Ink, Bulge and Swirl are adapted from **glfx.js** (https://github.com/evanw/glfx.js), MIT License, Copyright (C) 2011 by Evan Wallace.
+
 ## Sounds
 
 The bundled sound effects and music loops are original works made for ReelForge and released under CC0 1.0.

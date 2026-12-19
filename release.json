@@ -1,6 +1,6 @@
 {
-  "version": "0.2.68",
+  "version": "0.2.69",
   "date": "2026-12-19",
-  "sizeBytes": 28599843,
-  "notes": "## 63 new transitions\n\n- Pick from 73 transitions at every cut. 63 are new, from the open-source gl-transitions collection: cube, inside cube, page curl, ripple, water drop, swirl, doorway, glitch memories, glitch blocks, pixelize, mosaic, kaleidoscope, burn, film burn, lightning, lens flare, TV off, VHS, shatter, paper tear, book flip, puzzle, heart and star wipes, warp speed, speed lines and many more.\n- Every transition shows a live preview made from your own clips before you choose it.\n- Credits for the shaders are in THIRD_PARTY_NOTICES.md.\n"
+  "sizeBytes": 28604935,
+  "notes": "## Eleven new art and warp effects\n\n- New in Effects: Sketch, Cartoon, Oil paint, Emboss, Posterize, Crosshatch, Halftone, Hexagons, Ink, Bulge and Swirl.\n- Bulge and Swirl have a movable centre; Bulge pinches in when you drag the amount below zero.\n- Adapted from the open-source GPUImage (BSD 3-Clause) and glfx.js (MIT) libraries; credits are in THIRD_PARTY_NOTICES.md.\n"
 }
