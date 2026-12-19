@@ -1,6 +1,6 @@
 {
-  "version": "0.2.62",
+  "version": "0.2.63",
   "date": "2026-12-19",
   "sizeBytes": 28222044,
-  "notes": "## ReelForge 0.2.62\n\n- **See it before you pick it**: every filter, video effect, mask shape and transition now shows a small preview made from your own clip. Moving effects and transitions play as short loops, so you can compare them before choosing.\n"
+  "notes": "## ReelForge 0.2.63\n\n- **Animation previews**: In, Out and Combo animations now show a looping preview made from your clip, like filters, effects and transitions already do, so you can compare them before choosing.\n"
 }
