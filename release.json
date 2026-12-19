@@ -1,6 +1,6 @@
 {
-  "version": "0.2.67",
+  "version": "0.2.68",
   "date": "2026-12-19",
-  "sizeBytes": 28481889,
-  "notes": "## ReelForge 0.2.67\n\n- **More text animations**: new In and Out animations Zoom, Slide down, Slide left, Slide right, Spin, Drop and Stretch, and new loops Bounce, Float, Swing, Blink and Heartbeat. Find them in Text → Motion.\n"
+  "sizeBytes": 28599843,
+  "notes": "## 63 new transitions\n\n- Pick from 73 transitions at every cut. 63 are new, from the open-source gl-transitions collection: cube, inside cube, page curl, ripple, water drop, swirl, doorway, glitch memories, glitch blocks, pixelize, mosaic, kaleidoscope, burn, film burn, lightning, lens flare, TV off, VHS, shatter, paper tear, book flip, puzzle, heart and star wipes, warp speed, speed lines and many more.\n- Every transition shows a live preview made from your own clips before you choose it.\n- Credits for the shaders are in THIRD_PARTY_NOTICES.md.\n"
 }

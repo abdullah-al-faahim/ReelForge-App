@@ -18,6 +18,10 @@ Speech models (ggml Whisper tiny, base and small, q5_1) are downloaded by the ap
 
 Hind Siliguri, Noto Sans Bengali, Noto Serif Bengali, Anek Bangla, Baloo Da 2, Tiro Bangla, Inter, Poppins, Montserrat, Bebas Neue, Oswald, Anton, Lobster, Pacifico, Playfair Display. From https://github.com/google/fonts. License text: https://openfontlicense.org (the full text for each family ships inside the app). The website uses Poppins; its license is in `assets/Poppins-OFL.txt`.
 
+## Transitions
+
+63 transition shaders from **gl-transitions** (https://github.com/gl-transitions/gl-transitions), each by the author named in its file header. MIT License, Copyright (c) 2017-present gl-transitions contributors; "Page curl" (InvertedPageCurl) is by Hewlett-Packard under the BSD 3-Clause License. The files are shipped unchanged with their license headers.
+
 ## Sounds
 
 The bundled sound effects and music loops are original works made for ReelForge and released under CC0 1.0.
