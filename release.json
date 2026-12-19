@@ -1,6 +1,6 @@
 {
-  "version": "0.2.70",
+  "version": "0.2.71",
   "date": "2026-12-19",
   "sizeBytes": 28608367,
-  "notes": "## Eight new animations for clips, titles and stickers\n\n- New In and Out animations: Swash, Space, Tin, Flip, Foolish, Swap, Hole and Twister.\n- They work on video clips (Animation) and on titles and stickers (Text → Motion), with live previews.\n- Adapted from the open-source magic.css library (MIT); credits are in THIRD_PARTY_NOTICES.md.\n"
+  "notes": "## ReelForge 0.2.71\n\n- **Library transitions keep both clips moving in the export.** The 63 gl-transitions effects (cube, page curl, heart, ripple and the rest) used to freeze the outgoing clip on its last frame. Now it keeps playing through the transition, like the built-in transitions do.\n- **Faster in-app updates.** Updates now download over four connections at once with bigger buffers. If one connection drops, that part picks up where it stopped instead of the whole download starting over.\n"
 }

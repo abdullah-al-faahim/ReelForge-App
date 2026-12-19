@@ -48,7 +48,7 @@
 - **Colour grading**: colour wheels, RGB curves, HSL controls for eight hue bands and live video scopes
 - **Move on the preview**: drag an overlay, title or sticker on the preview to move it, pinch or turn with two fingers, or pull the corner handle to resize and rotate
 - **One-hand quick actions**: optional Split, Delete and Undo buttons right by your thumb
-- **In-app updates**: the app tells you when a new version is out (once a day, can be turned off), downloads it inside the app and opens Android's installer
+- **In-app updates**: the app tells you when a new version is out (once a day, can be turned off), downloads it inside the app over several connections at once (a dropped connection resumes instead of starting over) and opens Android's installer
 - **English and Bangla** interface
 
 ## Install
