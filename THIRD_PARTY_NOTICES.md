@@ -28,6 +28,10 @@ Sketch, Cartoon, Oil paint, Emboss, Posterize and Crosshatch are adapted from **
 
 Halftone, Hexagons, Ink, Bulge and Swirl are adapted from **glfx.js** (https://github.com/evanw/glfx.js), MIT License, Copyright (C) 2011 by Evan Wallace.
 
+## Animations
+
+The Swash, Space, Tin, Flip, Foolish, Swap, Hole and Twister animations are adapted from **magic.css** (https://github.com/miniMAC/magic), MIT License, Copyright (c) 2022 Christian Pucci.
+
 ## Sounds
 
 The bundled sound effects and music loops are original works made for ReelForge and released under CC0 1.0.

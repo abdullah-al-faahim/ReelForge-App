@@ -1,6 +1,6 @@
 {
-  "version": "0.2.69",
+  "version": "0.2.70",
   "date": "2026-12-19",
-  "sizeBytes": 28604935,
-  "notes": "## Eleven new art and warp effects\n\n- New in Effects: Sketch, Cartoon, Oil paint, Emboss, Posterize, Crosshatch, Halftone, Hexagons, Ink, Bulge and Swirl.\n- Bulge and Swirl have a movable centre; Bulge pinches in when you drag the amount below zero.\n- Adapted from the open-source GPUImage (BSD 3-Clause) and glfx.js (MIT) libraries; credits are in THIRD_PARTY_NOTICES.md.\n"
+  "sizeBytes": 28608367,
+  "notes": "## Eight new animations for clips, titles and stickers\n\n- New In and Out animations: Swash, Space, Tin, Flip, Foolish, Swap, Hole and Twister.\n- They work on video clips (Animation) and on titles and stickers (Text → Motion), with live previews.\n- Adapted from the open-source magic.css library (MIT); credits are in THIRD_PARTY_NOTICES.md.\n"
 }
