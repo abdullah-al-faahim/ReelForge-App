@@ -1,6 +1,6 @@
 {
-  "version": "0.2.63",
+  "version": "0.2.64",
   "date": "2026-12-19",
-  "sizeBytes": 28222044,
-  "notes": "## ReelForge 0.2.63\n\n- **Animation previews**: In, Out and Combo animations now show a looping preview made from your clip, like filters, effects and transitions already do, so you can compare them before choosing.\n"
+  "sizeBytes": 28468401,
+  "notes": "## ReelForge 0.2.64\n\n- **Better face finding**: Track face (Mosaic) and auto-reframe now use a proper face detection model that works offline. It follows faces close to the camera much more reliably, and no longer mistakes other things in a busy scene for faces.\n"
 }
