@@ -1,6 +1,6 @@
 {
-  "version": "0.2.86",
+  "version": "0.2.87",
   "date": "2026-12-22",
-  "sizeBytes": 28659515,
-  "notes": "## Sixteen more filters\n\n**Effects → Filters** now has 26 looks. The new ones are Golden, Airy, Moody, Cinema, Pastel, Neon, Matte, Sepia, Ocean, Forest, Night, Cross process, Retro, Food, Clean and Dusk.\n\nEach one shows a preview made from your own clip, so you can compare them before you pick.\n"
+  "sizeBytes": 28661259,
+  "notes": "## Sparkle, shine and kaleidoscope\n\n**Effects → Effects** has three new effects:\n\n- **Sparkle**: stars twinkle on the bright parts of your video.\n- **Shine**: a band of light sweeps across the picture now and then. The speed slider sets how often.\n- **Kaleidoscope**: folds the picture into mirrored wedges. Choose from 3 to 12 wedges, and turn up the speed to make it spin.\n"
 }
