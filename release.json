@@ -1,6 +1,6 @@
 {
-  "version": "0.2.85",
+  "version": "0.2.86",
   "date": "2026-12-22",
-  "sizeBytes": 28652595,
-  "notes": "## Snow, rain and lens flare\n\n**Effects → Effects** has three new effects:\n\n- **Snow**: flakes falling and drifting over your video. You can set how many there are and how fast they fall.\n- **Rain**: streaks of rain on a slightly darker, grey-day picture.\n- **Lens flare**: a bright light with a streak and coloured rings. Move the light with the X and Y sliders, or keyframe them so the light travels.\n"
+  "sizeBytes": 28659515,
+  "notes": "## Sixteen more filters\n\n**Effects → Filters** now has 26 looks. The new ones are Golden, Airy, Moody, Cinema, Pastel, Neon, Matte, Sepia, Ocean, Forest, Night, Cross process, Retro, Food, Clean and Dusk.\n\nEach one shows a preview made from your own clip, so you can compare them before you pick.\n"
 }
