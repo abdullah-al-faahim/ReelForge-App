@@ -1,6 +1,6 @@
 {
-  "version": "0.2.73",
-  "date": "2026-12-19",
-  "sizeBytes": 28608367,
-  "notes": "## ReelForge 0.2.73\n\n- **Smoother preview at cuts.** Playback used to hold for a few seconds just before a cut, most often when playing a project again. That hold came from a frame cache inside the video engine; it is turned off, so the preview now runs through cuts.\n- Moving a slider while the preview is paused still updates the picture live.\n"
+  "version": "0.2.74",
+  "date": "2026-12-21",
+  "sizeBytes": 28610799,
+  "notes": "## ReelForge 0.2.74\n\n- **Remove filler words.** In Captions → Edit by text, tap **Find fillers** to mark \"um\", \"uh\", \"hmm\" (and Bangla উম, হুম) plus stutters such as \"I I\". Check the marks, then Cut: picture, sound and captions are cut together in one undo step.\n- **Keep filler words** option for captions. Speech recognition normally leaves hesitations out; turn this on before generating captions so they are written down and can be found and cut.\n"
 }
