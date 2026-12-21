@@ -1,6 +1,6 @@
 {
-  "version": "0.2.74",
+  "version": "0.2.75",
   "date": "2026-12-21",
   "sizeBytes": 28610799,
-  "notes": "## ReelForge 0.2.74\n\n- **Remove filler words.** In Captions → Edit by text, tap **Find fillers** to mark \"um\", \"uh\", \"hmm\" (and Bangla উম, হুম) plus stutters such as \"I I\". Check the marks, then Cut: picture, sound and captions are cut together in one undo step.\n- **Keep filler words** option for captions. Speech recognition normally leaves hesitations out; turn this on before generating captions so they are written down and can be found and cut.\n"
+  "notes": "## ReelForge 0.2.75\n\n- **Animated GIF stickers.** Add a GIF from your phone as an overlay (Overlay tab) and it now plays and loops at its own speed, with its transparent background kept, in the preview and in the exported video. Move, resize, rotate, animate and apply effects or blend modes to it like any photo overlay.\n"
 }
