@@ -1,6 +1,6 @@
 {
-  "version": "0.2.88",
+  "version": "0.2.89",
   "date": "2026-12-22",
   "sizeBytes": 28663407,
-  "notes": "## More stickers\n\n**Stickers** has four new drawn stickers:\n\n- **Tick**, **Cross** and **Star**: they draw themselves on, like the arrow and circle.\n- **Speech bubble**: a comic-style bubble that pops in. It starts as \"Wow!\"; edit its text like any title.\n"
+  "notes": "## Fixes\n\n- A title or sticker you add while the video is paused now shows straight away. Before, it showed only an empty box until you played or moved the playhead, because its entrance animation starts from nothing. Press play to watch the entrance.\n- Pressing play right after an edit no longer risks interrupting playback as it starts.\n"
 }
