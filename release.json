@@ -1,6 +1,6 @@
 {
-  "version": "0.2.78",
+  "version": "0.2.79",
   "date": "2026-12-22",
-  "sizeBytes": 28628431,
-  "notes": "## Draw your own speed curve\n\n**Speed → Curve → Custom** lets you shape the speed of a clip yourself, as in CapCut.\n\n- Custom starts from the curve you already have, or from a flat 1x line. It shows five points across the clip.\n- Drag a point up to speed up (up to 10x) or down to slow down (down to 0.1x). The curve updates as you drag and is applied when you lift your finger.\n- Double-tap a point to put it back at 1x.\n- The clip's length on the timeline follows the curve, and undo works one change at a time.\n- The five ready-made curves (Montage, Hero, Bullet, Flash in, Flash out) are still there. Older projects open unchanged.\n"
+  "sizeBytes": 28628963,
+  "notes": "## Pitch slider\n\n**Voice effects** now has a **Pitch** slider that moves a clip's sound up or down by up to 12 semitones (one octave), one semitone at a time.\n\n- The timing stays the same, so the voice stays in sync with the picture.\n- It works together with Chipmunk and Deep: the slider moves their pitch further.\n- **Copy look → Paste look** copies it along with the other sound settings.\n"
 }
