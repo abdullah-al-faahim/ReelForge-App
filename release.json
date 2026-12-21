@@ -1,6 +1,6 @@
 {
-  "version": "0.2.76",
+  "version": "0.2.77",
   "date": "2026-12-22",
   "sizeBytes": 28610975,
-  "notes": "## Cleaner voice: Reduce noise now works under speech\n\n**Voice effects → Reduce noise** has a new engine. Before, it only turned the sound down between words. Now it works frequency by frequency, so steady background noise is lowered **under the voice as well as between words**. That covers hiss, hum, fans, air conditioning and room tone.\n\n- On a test clip with added hiss and hum, the noise between words dropped by about 16 dB. The noise under the voice dropped by about 11 dB, and the voice stayed at the same level.\n- Clips keep their exact length and stay in sync with the picture.\n- Works the same in the preview and in exports.\n\nIt is made for speech. A sound held unchanged for more than about 1.5 seconds, such as a long musical note, can be treated as noise. Changing noise such as wind or crowds is reduced less.\n"
+  "notes": "## GIFs now play on the main track\n\nBefore, a GIF added as a main clip showed only its first frame. Now it plays as a video clip.\n\n- The GIF keeps its own speed and loops until the clip is at least 3 seconds long. You can trim it, split it, speed it up, add transitions or effects, and do anything else you can do with a video.\n- Transparent parts show black, like the rest of the main track. For a sticker with its transparency kept, add the GIF from the **Overlay** tab instead.\n- The conversion is done once per GIF, when you add it.\n"
 }
