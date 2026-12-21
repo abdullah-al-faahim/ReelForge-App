@@ -44,7 +44,7 @@
 - **Storage manager**: see how much space each project takes and clear what is safe to clear
 - **Pro timeline**: deleting a shot pulls the titles, stickers and sounds after it along; drag clips to the edge to scroll
 - **Copy, paste and group**: copy clips and paste them at the playhead, even into another project; group titles, stickers and overlays so they move and delete together
-- **Animate effects**: keyframe any effect, colour adjustment, chroma key or mask setting so it changes over time
+- **Animate effects**: keyframe any effect, colour adjustment, chroma key or mask setting so it changes over time, with eight motion curves between keyframes (linear, ease in, ease out, smooth, hold, overshoot, bounce and elastic)
 - **Colour grading**: 26 built-in filters (golden, airy, moody, cinema, pastel, neon, sepia, retro and more) and your own .cube LUTs, colour wheels, RGB curves, HSL controls for eight hue bands and live video scopes
 - **Move on the preview**: drag an overlay, title or sticker on the preview to move it, pinch or turn with two fingers, or pull the corner handle to resize and rotate
 - **One-hand quick actions**: optional Split, Delete and Undo buttons right by your thumb

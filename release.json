@@ -1,6 +1,6 @@
 {
-  "version": "0.2.89",
+  "version": "0.2.90",
   "date": "2026-12-22",
-  "sizeBytes": 28663407,
-  "notes": "## Fixes\n\n- A title or sticker you add while the video is paused now shows straight away. Before, it showed only an empty box until you played or moved the playhead, because its entrance animation starts from nothing. Press play to watch the entrance.\n- Pressing play right after an edit no longer risks interrupting playback as it starts.\n"
+  "sizeBytes": 28664695,
+  "notes": "## Bouncier keyframes\n\nKeyframes have three new motion curves, so moves feel more alive:\n\n- **Overshoot**: goes a little past the next keyframe and settles back.\n- **Bounce**: lands on the next keyframe and bounces a few times.\n- **Elastic**: springs past it and wobbles to rest.\n\nPick them in the curve row that appears when the playhead is on a keyframe.\n"
 }
