@@ -1,6 +1,6 @@
 {
-  "version": "0.2.81",
+  "version": "0.2.82",
   "date": "2026-12-22",
-  "sizeBytes": 28631391,
-  "notes": "## 3D tilt\n\n**Effects → Effects** has a new effect, **3D tilt**, that turns your clip in perspective like a card seen at an angle.\n\n- **Tilt** leans the top back, or the bottom back when set below zero.\n- **Turn** swings the right side toward you, or away when set below zero.\n- Both sliders can be keyframed, so the picture can turn over time.\n"
+  "sizeBytes": 28631831,
+  "notes": "## Reverb\n\n**Voice effects** now has a **Reverb** slider that puts a clip's sound in a room, from dry (0%) up to a large hall sound (100%).\n\n- It works on videos and music or sound clips.\n- Choosing an equalizer preset keeps the reverb you set.\n"
 }
