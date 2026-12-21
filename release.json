@@ -1,6 +1,6 @@
 {
-  "version": "0.2.79",
+  "version": "0.2.80",
   "date": "2026-12-22",
-  "sizeBytes": 28628963,
-  "notes": "## Pitch slider\n\n**Voice effects** now has a **Pitch** slider that moves a clip's sound up or down by up to 12 semitones (one octave), one semitone at a time.\n\n- The timing stays the same, so the voice stays in sync with the picture.\n- It works together with Chipmunk and Deep: the slider moves their pitch further.\n- **Copy look → Paste look** copies it along with the other sound settings.\n"
+  "sizeBytes": 28630087,
+  "notes": "## Pen mask\n\n**Effects → Key & mask** has a new mask shape, **Pen**: a shape with eight points that you drag over a frame of your clip to cut out any area.\n\n- Feather and Invert work as they do for the other mask shapes.\n- The Position, Size and Rotation sliders move the whole shape.\n- Each drag is one step you can undo.\n"
 }
