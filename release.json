@@ -1,6 +1,6 @@
 {
-  "version": "0.2.77",
+  "version": "0.2.78",
   "date": "2026-12-22",
-  "sizeBytes": 28610975,
-  "notes": "## GIFs now play on the main track\n\nBefore, a GIF added as a main clip showed only its first frame. Now it plays as a video clip.\n\n- The GIF keeps its own speed and loops until the clip is at least 3 seconds long. You can trim it, split it, speed it up, add transitions or effects, and do anything else you can do with a video.\n- Transparent parts show black, like the rest of the main track. For a sticker with its transparency kept, add the GIF from the **Overlay** tab instead.\n- The conversion is done once per GIF, when you add it.\n"
+  "sizeBytes": 28628431,
+  "notes": "## Draw your own speed curve\n\n**Speed → Curve → Custom** lets you shape the speed of a clip yourself, as in CapCut.\n\n- Custom starts from the curve you already have, or from a flat 1x line. It shows five points across the clip.\n- Drag a point up to speed up (up to 10x) or down to slow down (down to 0.1x). The curve updates as you drag and is applied when you lift your finger.\n- Double-tap a point to put it back at 1x.\n- The clip's length on the timeline follows the curve, and undo works one change at a time.\n- The five ready-made curves (Montage, Hero, Bullet, Flash in, Flash out) are still there. Older projects open unchanged.\n"
 }
