@@ -1,6 +1,6 @@
 {
-  "version": "0.2.82",
+  "version": "0.2.83",
   "date": "2026-12-22",
-  "sizeBytes": 28631831,
-  "notes": "## Reverb\n\n**Voice effects** now has a **Reverb** slider that puts a clip's sound in a room, from dry (0%) up to a large hall sound (100%).\n\n- It works on videos and music or sound clips.\n- Choosing an equalizer preset keeps the reverb you set.\n"
+  "sizeBytes": 28634467,
+  "notes": "## Six more voice effects\n\n**Voice effects** now has 12 effects. The new ones are:\n\n- **Hall**: the voice in a big room.\n- **Underwater**: muffled and wobbling.\n- **Telephone**: the thin sound of a phone call.\n- **Vibrato**: a fast wobble in the voice.\n- **Chorus**: the voice doubled.\n- **Monster**: a much deeper, growling voice.\n\nThey keep the timing, and you can use them together with the pitch slider, reverb and the equalizer.\n"
 }
