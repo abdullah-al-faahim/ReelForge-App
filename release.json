@@ -1,6 +1,6 @@
 {
-  "version": "0.2.83",
+  "version": "0.2.84",
   "date": "2026-12-22",
-  "sizeBytes": 28634467,
-  "notes": "## Six more voice effects\n\n**Voice effects** now has 12 effects. The new ones are:\n\n- **Hall**: the voice in a big room.\n- **Underwater**: muffled and wobbling.\n- **Telephone**: the thin sound of a phone call.\n- **Vibrato**: a fast wobble in the voice.\n- **Chorus**: the voice doubled.\n- **Monster**: a much deeper, growling voice.\n\nThey keep the timing, and you can use them together with the pitch slider, reverb and the equalizer.\n"
+  "sizeBytes": 28634955,
+  "notes": "## Change pitch with speed\n\nThe **Speed** panel has a new switch, **Change pitch with speed**.\n\n- When it is on, a sped-up clip sounds higher and a slowed-down clip sounds lower, like a tape.\n- When it is off (the default), the sound keeps its pitch at any speed, as before.\n- It works with speed curves too.\n"
 }
