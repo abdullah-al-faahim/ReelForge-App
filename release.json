@@ -1,6 +1,6 @@
 {
-  "version": "0.2.91",
+  "version": "0.2.92",
   "date": "2026-12-22",
-  "sizeBytes": 28820543,
-  "notes": "## Thirteen more sound effects\n\n**Audio → Sounds** now has 37 built-in effects. The new ones are Boing, Laser, Record scratch, Slide whistle, Sparkle, Magic, Phone vibrate, Coin, Level up, Cash register, Wrong buzzer, Thud and Dun dun.\n\nThey work offline and are free to use anywhere.\n"
+  "sizeBytes": 30441616,
+  "notes": "## Five more music loops\n\n**Audio → Music** now has 8 built-in loops. The new ones are:\n\n- **Cinematic 70**: slow strings and big booms for dramatic moments.\n- **Hip-hop 90**: a laid-back beat with electric piano.\n- **Acoustic 100**: strummed guitar for travel and everyday videos.\n- **Bright 110**: cheerful piano and claps for product and how-to videos.\n- **EDM 126**: a pumping dance beat.\n\nThey work offline and are free to use anywhere.\n"
 }
