@@ -1,6 +1,6 @@
 {
-  "version": "0.2.84",
+  "version": "0.2.85",
   "date": "2026-12-22",
-  "sizeBytes": 28634955,
-  "notes": "## Change pitch with speed\n\nThe **Speed** panel has a new switch, **Change pitch with speed**.\n\n- When it is on, a sped-up clip sounds higher and a slowed-down clip sounds lower, like a tape.\n- When it is off (the default), the sound keeps its pitch at any speed, as before.\n- It works with speed curves too.\n"
+  "sizeBytes": 28652595,
+  "notes": "## Snow, rain and lens flare\n\n**Effects → Effects** has three new effects:\n\n- **Snow**: flakes falling and drifting over your video. You can set how many there are and how fast they fall.\n- **Rain**: streaks of rain on a slightly darker, grey-day picture.\n- **Lens flare**: a bright light with a streak and coloured rings. Move the light with the X and Y sliders, or keyframe them so the light travels.\n"
 }
