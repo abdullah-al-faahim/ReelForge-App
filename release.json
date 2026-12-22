@@ -1,6 +1,6 @@
 {
-  "version": "0.2.96",
+  "version": "0.2.97",
   "date": "2026-12-22",
-  "sizeBytes": 30446808,
-  "notes": "## Five more clip animations\n\nSelect a clip and open **Animation**. The In and Out tabs now have **Flicker**, **Shake**, **Swing**, **Elastic** and **Rise**, the same lively moves titles got in 0.2.93.\n\nThat makes 21 clip animations in all, each with a live preview.\n"
+  "sizeBytes": 30448968,
+  "notes": "## Five more voice effects\n\nSelect a clip and open **Voice effects**. There are five new voices:\n\n- **Alien**: a little higher, with a sci-fi buzz.\n- **8-bit**: grainy, like an old video game.\n- **Fan**: choppy, as if talking into a spinning fan.\n- **Cave**: long, dark echoes.\n- **Distorted**: loud and overdriven.\n\nThat makes 17 voice effects in all.\n"
 }
