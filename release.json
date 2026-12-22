@@ -1,6 +1,6 @@
 {
-  "version": "0.2.93",
+  "version": "0.2.94",
   "date": "2026-12-22",
-  "sizeBytes": 30443744,
-  "notes": "## Five more title animations\n\n**Text → Motion** has five new ways for titles to come in and go out:\n\n- **Flicker**: flickers on like a neon sign.\n- **Shake**: shakes into place.\n- **Swing**: swings in like a pendulum.\n- **Elastic**: springs in past full size and settles.\n- **Rise**: rises from below with a little overshoot.\n\nThat makes 25 entrances and exits in all.\n"
+  "sizeBytes": 30444612,
+  "notes": "## Four more title loops\n\n**Text → Motion → Loop** has four new motions that repeat while a title is on screen:\n\n- **Spin**: turns slowly round.\n- **Shake**: a quick shake every two seconds.\n- **Jelly**: squashes and stretches.\n- **Ta-da**: grows and wiggles every two seconds to grab attention.\n\nThat makes 11 loops in all.\n"
 }
