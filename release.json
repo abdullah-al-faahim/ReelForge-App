@@ -1,6 +1,6 @@
 {
-  "version": "0.3.3",
+  "version": "0.3.4",
   "date": "2026-12-22",
   "sizeBytes": 30459368,
-  "notes": "## Looping clip motions\n\nSelect a clip, open **Animation → Combo** and pick a motion under **Loop**. The clip will pulse, wiggle, bounce, float, swing, beat like a heart, wobble like jelly and more, for its whole length.\n\nThe picture zooms in slightly while it moves, so the edges of the frame never show.\n"
+  "notes": "## Motion blur fixes\n\n- **Motion blur** now follows the looping clip motions under **Animation → Combo**, so a wiggle or shake smears naturally.\n- Fixed a thin dark line that could appear along the edge of the video while motion blur was on and the picture was moving.\n"
 }
