@@ -1,6 +1,6 @@
 {
-  "version": "0.3.1",
+  "version": "0.3.2",
   "date": "2026-12-22",
-  "sizeBytes": 30456340,
-  "notes": "## Five more sound presets\n\nSelect a clip, open **Voice effects** and look under **Equalizer**. There are five new one-tap presets:\n\n- **Music**: fuller lows and highs.\n- **Less boom**: cuts wind, traffic and handling rumble.\n- **Loud**: keeps speech loud and even.\n- **Muffled**: sounds like it is coming through a wall.\n- **Phone speaker**: helps speech carry on small phone speakers.\n"
+  "sizeBytes": 30458972,
+  "notes": "## Six more filters\n\n**Filters** has six new looks: **Bleach** (classic bleach-bypass film), **Polaroid**, **Rose**, **Lime**, **Arctic** and **Chrome**. Each shows a live preview made from your own clip.\n\nThat makes 32 built-in filters in all.\n"
 }
