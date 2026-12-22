@@ -1,6 +1,6 @@
 {
-  "version": "0.2.92",
+  "version": "0.2.93",
   "date": "2026-12-22",
-  "sizeBytes": 30441616,
-  "notes": "## Five more music loops\n\n**Audio → Music** now has 8 built-in loops. The new ones are:\n\n- **Cinematic 70**: slow strings and big booms for dramatic moments.\n- **Hip-hop 90**: a laid-back beat with electric piano.\n- **Acoustic 100**: strummed guitar for travel and everyday videos.\n- **Bright 110**: cheerful piano and claps for product and how-to videos.\n- **EDM 126**: a pumping dance beat.\n\nThey work offline and are free to use anywhere.\n"
+  "sizeBytes": 30443744,
+  "notes": "## Five more title animations\n\n**Text → Motion** has five new ways for titles to come in and go out:\n\n- **Flicker**: flickers on like a neon sign.\n- **Shake**: shakes into place.\n- **Swing**: swings in like a pendulum.\n- **Elastic**: springs in past full size and settles.\n- **Rise**: rises from below with a little overshoot.\n\nThat makes 25 entrances and exits in all.\n"
 }
