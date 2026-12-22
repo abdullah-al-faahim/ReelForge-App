@@ -1,6 +1,6 @@
 {
-  "version": "0.3.5",
+  "version": "0.3.6",
   "date": "2026-12-22",
   "sizeBytes": 30459368,
-  "notes": "## Animate picture-in-picture videos\n\nVideos added with **Overlay** now have the **Animation** tool too. In and out animations, Combo moves and loops all work on them. A picture-in-picture video spins, zooms and wobbles around its own centre, and the video underneath shows through around it.\n"
+  "notes": "## Animate photo overlays\n\nPhotos added with **Overlay** now have the **Animation** tool too. In and out animations, Combo moves and loops all work on them. Every picture layer in a project can now be animated.\n"
 }
