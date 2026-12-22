@@ -1,6 +1,6 @@
 {
-  "version": "0.2.95",
+  "version": "0.2.96",
   "date": "2026-12-22",
   "sizeBytes": 30446808,
-  "notes": "## Five more drawn stickers\n\n**Stickers** has five new hand-drawn shapes that draw themselves on, great for pointing things out:\n\n- **Curved arrow**\n- **Zigzag** underline\n- **Scribble** circle\n- **Lightning** bolt\n- **Sparkles**\n\nThat makes 17 drawn stickers in all. Change their colour and size like any title.\n"
+  "notes": "## Five more clip animations\n\nSelect a clip and open **Animation**. The In and Out tabs now have **Flicker**, **Shake**, **Swing**, **Elastic** and **Rise**, the same lively moves titles got in 0.2.93.\n\nThat makes 21 clip animations in all, each with a live preview.\n"
 }
