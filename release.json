@@ -1,6 +1,6 @@
 {
-  "version": "0.3.2",
+  "version": "0.3.3",
   "date": "2026-12-22",
-  "sizeBytes": 30458972,
-  "notes": "## Six more filters\n\n**Filters** has six new looks: **Bleach** (classic bleach-bypass film), **Polaroid**, **Rose**, **Lime**, **Arctic** and **Chrome**. Each shows a live preview made from your own clip.\n\nThat makes 32 built-in filters in all.\n"
+  "sizeBytes": 30459368,
+  "notes": "## Looping clip motions\n\nSelect a clip, open **Animation → Combo** and pick a motion under **Loop**. The clip will pulse, wiggle, bounce, float, swing, beat like a heart, wobble like jelly and more, for its whole length.\n\nThe picture zooms in slightly while it moves, so the edges of the frame never show.\n"
 }
