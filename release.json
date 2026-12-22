@@ -1,6 +1,6 @@
 {
-  "version": "0.4.1",
+  "version": "0.4.2",
   "date": "2026-12-22",
   "sizeBytes": 30479308,
-  "notes": "## More blend modes\n\nPhoto overlays now have 13 blend modes: Darken, Lighten, Color burn, Color dodge, Soft light, Hard light, Difference and Exclusion join Normal, Screen, Multiply, Overlay and Add. Each one shows a small preview tile, so you can see what it does before choosing.\n"
+  "notes": "## Any speed\n\nThe Speed panel has a slider for any speed from 0.1x to 100x, below the quick 0.25x–4x buttons. It applies when you let go, so one drag is one undo step.\n"
 }
