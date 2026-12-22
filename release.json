@@ -1,6 +1,6 @@
 {
-  "version": "0.3.9",
+  "version": "0.4.0",
   "date": "2026-12-22",
   "sizeBytes": 30475752,
-  "notes": "## Caption look previews\n\nIn **Captions → Look**, every built-in and saved look now plays a small preview of your own captions, with its colours, entrance and word highlight, before you apply it.\n"
+  "notes": "## Curves you can see\n\n- **Speed → Curve** shows every speed ramp (Montage, Hero, Bullet, Flash in and more) as a small graph, with normal speed as a dashed line.\n- **Keyframe easing** shows each curve's shape, including back, bounce and elastic.\n"
 }
