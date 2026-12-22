@@ -1,6 +1,6 @@
 {
-  "version": "0.2.99",
+  "version": "0.3.0",
   "date": "2026-12-22",
-  "sizeBytes": 30450644,
-  "notes": "## Fixes\n\n- **Text to speech, Split and Duplicate now use the words you just typed.** Before, they used the old text until you pressed Done or closed the panel.\n- **Duplicated projects are named properly**, for example \"My reel copy\" instead of \"My reelcopy\".\n"
+  "sizeBytes": 30454128,
+  "notes": "## Eight more title looks\n\n**Text → Styles** has eight new one-tap looks: **Neon sign**, **Flame**, **Comic**, **Breaking**, **Alert**, **Party**, **Minimal** and **Bangla**. Many come with motion built in, such as a neon flicker, a jelly wobble or a shake.\n\nThat makes 21 title looks in all.\n"
 }
