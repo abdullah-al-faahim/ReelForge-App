@@ -1,6 +1,6 @@
 {
-  "version": "0.3.0",
+  "version": "0.3.1",
   "date": "2026-12-22",
-  "sizeBytes": 30454128,
-  "notes": "## Eight more title looks\n\n**Text → Styles** has eight new one-tap looks: **Neon sign**, **Flame**, **Comic**, **Breaking**, **Alert**, **Party**, **Minimal** and **Bangla**. Many come with motion built in, such as a neon flicker, a jelly wobble or a shake.\n\nThat makes 21 title looks in all.\n"
+  "sizeBytes": 30456340,
+  "notes": "## Five more sound presets\n\nSelect a clip, open **Voice effects** and look under **Equalizer**. There are five new one-tap presets:\n\n- **Music**: fuller lows and highs.\n- **Less boom**: cuts wind, traffic and handling rumble.\n- **Loud**: keeps speech loud and even.\n- **Muffled**: sounds like it is coming through a wall.\n- **Phone speaker**: helps speech carry on small phone speakers.\n"
 }
