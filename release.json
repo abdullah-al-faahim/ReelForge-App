@@ -1,6 +1,6 @@
 {
-  "version": "0.2.98",
+  "version": "0.2.99",
   "date": "2026-12-22",
-  "sizeBytes": 30450628,
-  "notes": "## Three more caption styles\n\nCaptions can follow the voice in three new ways (**Text → Style → Highlight**, or the new **Reveal** look in Captions):\n\n- **Reveal**: words appear one by one as they are spoken, without the line jumping around.\n- **Dim**: words still to come are faded; the word being said is coloured.\n- **Underline**: the word being said is underlined and coloured.\n"
+  "sizeBytes": 30450644,
+  "notes": "## Fixes\n\n- **Text to speech, Split and Duplicate now use the words you just typed.** Before, they used the old text until you pressed Done or closed the panel.\n- **Duplicated projects are named properly**, for example \"My reel copy\" instead of \"My reelcopy\".\n"
 }
