@@ -1,6 +1,6 @@
 {
-  "version": "0.2.97",
+  "version": "0.2.98",
   "date": "2026-12-22",
-  "sizeBytes": 30448968,
-  "notes": "## Five more voice effects\n\nSelect a clip and open **Voice effects**. There are five new voices:\n\n- **Alien**: a little higher, with a sci-fi buzz.\n- **8-bit**: grainy, like an old video game.\n- **Fan**: choppy, as if talking into a spinning fan.\n- **Cave**: long, dark echoes.\n- **Distorted**: loud and overdriven.\n\nThat makes 17 voice effects in all.\n"
+  "sizeBytes": 30450628,
+  "notes": "## Three more caption styles\n\nCaptions can follow the voice in three new ways (**Text → Style → Highlight**, or the new **Reveal** look in Captions):\n\n- **Reveal**: words appear one by one as they are spoken, without the line jumping around.\n- **Dim**: words still to come are faded; the word being said is coloured.\n- **Underline**: the word being said is underlined and coloured.\n"
 }
