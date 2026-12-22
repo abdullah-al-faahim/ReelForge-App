@@ -1,6 +1,6 @@
 {
-  "version": "0.3.6",
+  "version": "0.3.7",
   "date": "2026-12-22",
   "sizeBytes": 30459368,
-  "notes": "## Animate photo overlays\n\nPhotos added with **Overlay** now have the **Animation** tool too. In and out animations, Combo moves and loops all work on them. Every picture layer in a project can now be animated.\n"
+  "notes": "## Loop previews\n\nThe **Loop** motions under **Animation → Combo** now each play a small moving preview made from your own clip, so you can see the motion before you pick it.\n"
 }
