@@ -1,6 +1,6 @@
 {
-  "version": "0.3.7",
+  "version": "0.3.8",
   "date": "2026-12-22",
-  "sizeBytes": 30459368,
-  "notes": "## Loop previews\n\nThe **Loop** motions under **Animation → Combo** now each play a small moving preview made from your own clip, so you can see the motion before you pick it.\n"
+  "sizeBytes": 30475752,
+  "notes": "## Title motion previews\n\nIn **Text → Motion**, every In, Out and Loop motion now plays a small preview of your own title, in its own font and colours. Caption highlights under **Words** preview the same way. Now every animation in the app shows itself before you pick it.\n"
 }
