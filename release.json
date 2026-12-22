@@ -1,6 +1,6 @@
 {
-  "version": "0.4.4",
+  "version": "0.4.5",
   "date": "2026-12-22",
   "sizeBytes": 30481468,
-  "notes": "## Smoother editing\n\n- **Faster from the first launch:** the app now ships a profile of its editing paths (opening a project, timeline scrolling, playback, clip panels), so your phone compiles them when the app is installed instead of running them slowly at first.\n- **Smoother playback with panels open:** Adjust, Effects and Clip audio no longer redraw themselves on every frame while the video plays.\n- **Lighter timeline:** clip labels are no longer re-measured on every frame.\n"
+  "notes": "## Playback fixes\n\n- **Play works after moving a clip:** dragging a clip to the start (or any edit while the video was still loading) could leave the play button doing nothing until the app was reopened. The player now recovers by itself.\n- **Smoother animated titles:** typewriter, word highlights, glowing and shadowed titles and animated stickers are drawn ahead of time, so playback no longer stutters when they appear.\n"
 }
