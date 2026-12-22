@@ -1,6 +1,6 @@
 {
-  "version": "0.4.3",
+  "version": "0.4.4",
   "date": "2026-12-22",
   "sizeBytes": 30481468,
-  "notes": "## Shadow controls for titles\n\nTurn on **Shadow** in Text → Style to set its colour, opacity, blur, distance and angle. Existing titles keep the shadow they had.\n"
+  "notes": "## Smoother editing\n\n- **Faster from the first launch:** the app now ships a profile of its editing paths (opening a project, timeline scrolling, playback, clip panels), so your phone compiles them when the app is installed instead of running them slowly at first.\n- **Smoother playback with panels open:** Adjust, Effects and Clip audio no longer redraw themselves on every frame while the video plays.\n- **Lighter timeline:** clip labels are no longer re-measured on every frame.\n"
 }
