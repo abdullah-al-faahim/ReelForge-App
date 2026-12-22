@@ -1,6 +1,6 @@
 {
-  "version": "0.4.5",
+  "version": "0.4.6",
   "date": "2026-12-22",
   "sizeBytes": 30481468,
-  "notes": "## Playback fixes\n\n- **Play works after moving a clip:** dragging a clip to the start (or any edit while the video was still loading) could leave the play button doing nothing until the app was reopened. The player now recovers by itself.\n- **Smoother animated titles:** typewriter, word highlights, glowing and shadowed titles and animated stickers are drawn ahead of time, so playback no longer stutters when they appear.\n"
+  "notes": "## Smoother playback around titles\n\n- With a title or clip selected, its on-screen handles no longer redraw on every frame while the video plays.\n- Picture-in-picture layers and the title layer above them are no longer jumped back into place when they fall behind for a moment (for example on a title's first frame). Those jumps made the layer freeze briefly. A layer is now corrected only if it stays out of step.\n"
 }
