@@ -1,6 +1,6 @@
 {
-  "version": "0.4.6",
-  "date": "2026-12-22",
+  "version": "0.4.7",
+  "date": "2026-12-23",
   "sizeBytes": 30481468,
-  "notes": "## Smoother playback around titles\n\n- With a title or clip selected, its on-screen handles no longer redraw on every frame while the video plays.\n- Picture-in-picture layers and the title layer above them are no longer jumped back into place when they fall behind for a moment (for example on a title's first frame). Those jumps made the layer freeze briefly. A layer is now corrected only if it stays out of step.\n"
+  "notes": "## Fit whole video works from anywhere\n\n- The Fit button above the timeline now always shows the whole video, start to end, wherever the playhead is. Before, it could cut off up to half the video.\n"
 }
