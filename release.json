@@ -1,6 +1,6 @@
 {
-  "version": "0.4.10",
+  "version": "0.4.11",
   "date": "2026-12-23",
   "sizeBytes": 30498820,
-  "notes": "## True colours for see-through photos\n\n- Fixed: photo overlays with see-through or soft parts (transparent PNGs, stickers, feathered masks, green-screen edges) came out too dark. They now show their real colours, in the preview and in exports. Overlays in your existing projects may look a little brighter.\n\nInstall it over the old version; uninstalling first deletes your projects.\n"
+  "notes": "## True colours for see-through video overlays\n\n- Fixed: a video overlay with lowered opacity or a fade looked much too bright in the preview. The preview now matches the export.\n- Fixed: soft mask edges, green-screen edges and rounded frames came out too dark in exported videos, and soft masks on the main video faded to black too quickly.\n- Blur, zoom blur and motion blur no longer darken the edges of overlays.\n\nProjects you already have may look slightly different where they use these: soft edges are lighter in exports, faded overlays are darker in the preview.\n\nInstall it over the old version; uninstalling first deletes your projects.\n"
 }
