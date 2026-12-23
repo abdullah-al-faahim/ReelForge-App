@@ -1,6 +1,6 @@
 {
-  "version": "0.4.7",
+  "version": "0.4.8",
   "date": "2026-12-23",
-  "sizeBytes": 30481468,
-  "notes": "## Fit whole video works from anywhere\n\n- The Fit button above the timeline now always shows the whole video, start to end, wherever the playhead is. Before, it could cut off up to half the video.\n"
+  "sizeBytes": 30497888,
+  "notes": "## Help find playback lag\n\n- Settings > Save diagnostics log now also records how smoothly the preview played: where it stalled, for how long, and what kind of thing was on screen at that moment (a title, a cut, a layer). It never includes your title words or file names, and it stays on your phone until you share it.\n- To report lag: play the project past the part that stutters, pause, repeat once or twice, then save the log and send it.\n\nThis version does not change playback speed itself. Install it over the old version; uninstalling first deletes your projects."
 }
