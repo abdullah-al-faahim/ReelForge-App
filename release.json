@@ -1,6 +1,6 @@
 {
-  "version": "0.4.9",
+  "version": "0.4.10",
   "date": "2026-12-23",
-  "sizeBytes": 30498816,
-  "notes": "## Title boxes you can shape, and truer title colours\n\n- Titles with a background now have sliders for opacity, padding and rounded corners (Text > Style > Background).\n- Fixed: see-through parts of titles, such as glows, coloured shadows and see-through boxes, came out darker than the colour you picked. Titles in your existing projects may look a little brighter, in the preview and in exports.\n\nInstall it over the old version; uninstalling first deletes your projects.\n"
+  "sizeBytes": 30498820,
+  "notes": "## True colours for see-through photos\n\n- Fixed: photo overlays with see-through or soft parts (transparent PNGs, stickers, feathered masks, green-screen edges) came out too dark. They now show their real colours, in the preview and in exports. Overlays in your existing projects may look a little brighter.\n\nInstall it over the old version; uninstalling first deletes your projects.\n"
 }
