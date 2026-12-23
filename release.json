@@ -1,6 +1,6 @@
 {
-  "version": "0.4.8",
+  "version": "0.4.9",
   "date": "2026-12-23",
-  "sizeBytes": 30497888,
-  "notes": "## Help find playback lag\n\n- Settings > Save diagnostics log now also records how smoothly the preview played: where it stalled, for how long, and what kind of thing was on screen at that moment (a title, a cut, a layer). It never includes your title words or file names, and it stays on your phone until you share it.\n- To report lag: play the project past the part that stutters, pause, repeat once or twice, then save the log and send it.\n\nThis version does not change playback speed itself. Install it over the old version; uninstalling first deletes your projects."
+  "sizeBytes": 30498816,
+  "notes": "## Title boxes you can shape, and truer title colours\n\n- Titles with a background now have sliders for opacity, padding and rounded corners (Text > Style > Background).\n- Fixed: see-through parts of titles, such as glows, coloured shadows and see-through boxes, came out darker than the colour you picked. Titles in your existing projects may look a little brighter, in the preview and in exports.\n\nInstall it over the old version; uninstalling first deletes your projects.\n"
 }
