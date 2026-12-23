@@ -1,6 +1,6 @@
 {
-  "version": "0.4.11",
+  "version": "0.4.12",
   "date": "2026-12-23",
-  "sizeBytes": 30498820,
-  "notes": "## True colours for see-through video overlays\n\n- Fixed: a video overlay with lowered opacity or a fade looked much too bright in the preview. The preview now matches the export.\n- Fixed: soft mask edges, green-screen edges and rounded frames came out too dark in exported videos, and soft masks on the main video faded to black too quickly.\n- Blur, zoom blur and motion blur no longer darken the edges of overlays.\n\nProjects you already have may look slightly different where they use these: soft edges are lighter in exports, faded overlays are darker in the preview.\n\nInstall it over the old version; uninstalling first deletes your projects.\n"
+  "sizeBytes": 30499456,
+  "notes": "## Exports that no longer give up on a busy phone\n\n- Fixed: an export could stop with \"This device could not encode the video\" when the phone was only slow or busy for about 10 seconds. It now waits up to a minute before giving up. The same goes for the preview copies made of large videos.\n- If an export really does get stuck, the message now says so and suggests closing other apps.\n- The diagnostics log records the exact reason for a failed export.\n\nInstall it over the old version; uninstalling first deletes your projects.\n"
 }
