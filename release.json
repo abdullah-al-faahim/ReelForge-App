@@ -1,6 +1,6 @@
 {
-  "version": "0.4.13",
+  "version": "0.4.14",
   "date": "2026-12-24",
-  "sizeBytes": 30499460,
-  "notes": "## Cleaner green-screen edges\n\n- Fixed: Chroma key left a green or blue rim and a grey halo around soft edges such as hair and motion blur. Most of it is now gone, in the preview and in exports.\n- Projects that already use Chroma key will look a little different. If green parts of your subject look dull, lower **Spill**.\n- If a real green screen does not disappear, raise **Similarity** to about 70%.\n- Clips made with Remove background keep green clothes as they were.\n\nInstall it over the old version; uninstalling first deletes your projects.\n"
+  "sizeBytes": 30499456,
+  "notes": "## Cuts land on the exact frame in exports\n\n- Fixed: most cuts in an exported video came one frame late, and the video was one frame longer than the project. Cuts now fall on the exact frame, so they line up better with the sound, and the length matches.\n- This covers clips at any speed, 24, 29.97, 30 and 60 fps footage, photos, gaps and video overlays.\n\nInstall it over the old version; uninstalling first deletes your projects.\n"
 }
