@@ -1,6 +1,6 @@
 {
-  "version": "0.4.14",
+  "version": "0.4.15",
   "date": "2026-12-24",
-  "sizeBytes": 30499456,
-  "notes": "## Cuts land on the exact frame in exports\n\n- Fixed: most cuts in an exported video came one frame late, and the video was one frame longer than the project. Cuts now fall on the exact frame, so they line up better with the sound, and the length matches.\n- This covers clips at any speed, 24, 29.97, 30 and 60 fps footage, photos, gaps and video overlays.\n\nInstall it over the old version; uninstalling first deletes your projects.\n"
+  "sizeBytes": 30499460,
+  "notes": "## No more green edge after Remove background\n\n- Fixed: Remove background left a bright green line around the person. It is gone.\n- Green clothes keep their colour: for a person in green, the app now uses a blue screen instead.\n- If someone wears both green and blue, a thin coloured edge can stay.\n- Clips you cut out before this update do not change by themselves. Remove the background again from the original clip, or raise Spill under Key & mask.\n\nInstall it over the old version; uninstalling first deletes your projects.\n"
 }
