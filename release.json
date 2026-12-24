@@ -1,6 +1,6 @@
 {
-  "version": "0.4.19",
+  "version": "0.4.20",
   "date": "2026-12-24",
-  "sizeBytes": 30504157,
-  "notes": "## New icons\n\n- Most icons in the app are new, from the open-source Icon Monks set, with one line style across the editor, home screen, settings, library and export.\n- Clearer pictures for several tools: a diamond for keyframes, a cut-out person for Remove background, a rewind sign for Reverse.\n- Buttons, labels and where things are have not changed.\n\nInstall it over the old version; uninstalling first deletes your projects.\n"
+  "sizeBytes": 30504153,
+  "notes": "## Timeline pictures come back\n\n- Fixed: clips in the timeline could stay plain grey for good after Android cleared the app's cache, or in a project opened from a project file. The pictures are now made again when you open the project.\n- Long to short uses the same pictures to find scene changes, so it works better in those projects too.\n\nInstall it over the old version; uninstalling first deletes your projects.\n"
 }
