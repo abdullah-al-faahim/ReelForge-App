@@ -1,6 +1,6 @@
 {
-  "version": "0.4.17",
+  "version": "0.4.18",
   "date": "2026-12-24",
-  "sizeBytes": 30499460,
-  "notes": "## Remove background twice, still one key\n\n- Fixed: using Remove background again on the same clip added a second, hidden chroma key that the sliders could not change. The clip now keeps the key it has, with your slider settings.\n- Remove background on a clip that already has a chroma key, such as a green-screen video, now works with that key instead of adding another.\n\nA clip that already has two keys can be cleaned up: set Chroma key to None, then choose Green or Blue, whichever it was before.\n\nInstall it over the old version; uninstalling first deletes your projects.\n"
+  "sizeBytes": 30500140,
+  "notes": "## Remove background twice no longer harms the person\n\n- Fixed: using Remove background again on the same clip could cut away parts of the person, such as a shirt. The clip now stays as it is, and the app tells you the background is already removed.\n- If you had removed the clip's Chroma key, using Remove background again brings it back in the right colour, without cutting the clip again.\n\nUse the Chroma key sliders to adjust the edge of a clip whose background is already removed.\n\nInstall it over the old version; uninstalling first deletes your projects.\n"
 }
