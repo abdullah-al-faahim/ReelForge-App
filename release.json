@@ -1,6 +1,6 @@
 {
-  "version": "0.4.20",
+  "version": "0.4.21",
   "date": "2026-12-24",
   "sizeBytes": 30504153,
-  "notes": "## Timeline pictures come back\n\n- Fixed: clips in the timeline could stay plain grey for good after Android cleared the app's cache, or in a project opened from a project file. The pictures are now made again when you open the project.\n- Long to short uses the same pictures to find scene changes, so it works better in those projects too.\n\nInstall it over the old version; uninstalling first deletes your projects.\n"
+  "notes": "## Remove background: cut-outs stay safe after more editing\n\n- Fixed: if you removed a clip's background and then reversed, stabilized or blurred it, using Remove background again could still cut away parts of the person. The clip now stays as it is, and the app tells you the background is already removed.\n- The same now holds for clips in a project opened from a project file.\n\nClips that were reversed, stabilized or blurred, or projects that were opened from a file, before this version are not recognised. For those, do not use Remove background a second time.\n\nInstall it over the old version; uninstalling first deletes your projects.\n"
 }
