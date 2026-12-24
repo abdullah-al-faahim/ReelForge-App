@@ -1,6 +1,6 @@
 {
-  "version": "0.4.12",
-  "date": "2026-12-23",
-  "sizeBytes": 30499456,
-  "notes": "## Exports that no longer give up on a busy phone\n\n- Fixed: an export could stop with \"This device could not encode the video\" when the phone was only slow or busy for about 10 seconds. It now waits up to a minute before giving up. The same goes for the preview copies made of large videos.\n- If an export really does get stuck, the message now says so and suggests closing other apps.\n- The diagnostics log records the exact reason for a failed export.\n\nInstall it over the old version; uninstalling first deletes your projects.\n"
+  "version": "0.4.13",
+  "date": "2026-12-24",
+  "sizeBytes": 30499460,
+  "notes": "## Cleaner green-screen edges\n\n- Fixed: Chroma key left a green or blue rim and a grey halo around soft edges such as hair and motion blur. Most of it is now gone, in the preview and in exports.\n- Projects that already use Chroma key will look a little different. If green parts of your subject look dull, lower **Spill**.\n- If a real green screen does not disappear, raise **Similarity** to about 70%.\n- Clips made with Remove background keep green clothes as they were.\n\nInstall it over the old version; uninstalling first deletes your projects.\n"
 }
