@@ -1,6 +1,6 @@
 {
-  "version": "0.4.18",
+  "version": "0.4.19",
   "date": "2026-12-24",
-  "sizeBytes": 30500140,
-  "notes": "## Remove background twice no longer harms the person\n\n- Fixed: using Remove background again on the same clip could cut away parts of the person, such as a shirt. The clip now stays as it is, and the app tells you the background is already removed.\n- If you had removed the clip's Chroma key, using Remove background again brings it back in the right colour, without cutting the clip again.\n\nUse the Chroma key sliders to adjust the edge of a clip whose background is already removed.\n\nInstall it over the old version; uninstalling first deletes your projects.\n"
+  "sizeBytes": 30504157,
+  "notes": "## New icons\n\n- Most icons in the app are new, from the open-source Icon Monks set, with one line style across the editor, home screen, settings, library and export.\n- Clearer pictures for several tools: a diamond for keyframes, a cut-out person for Remove background, a rewind sign for Reverse.\n- Buttons, labels and where things are have not changed.\n\nInstall it over the old version; uninstalling first deletes your projects.\n"
 }
