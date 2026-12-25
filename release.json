@@ -1,6 +1,6 @@
 {
-  "version": "0.4.28",
+  "version": "0.4.29",
   "date": "2026-12-26",
   "sizeBytes": 44016746,
-  "notes": "## Frozen pictures fixed, slow tools faster\n\n- Fixed: Reverse, Remove background, Blur background, Stabilize and imported GIFs could come out with a picture that froze part way while the sound went on. If one of your clips has this, undo the tool (or add the clip again) and run it once more.\n- Fixed: some phones refused videos they can play (\"This device cannot play some files\"), mostly high-quality or upright 1080p ones.\n- Faster: Reverse, Stabilize and Track read video with one decoder that keeps running. The gain is largest on Android 8, where Reverse took several times as long before.\n- Faster: Stabilize now moves the picture on the graphics chip.\n\nSpeeds were measured on emulators; your phone will differ. HDR videos are read as before.\n\nInstall it over the old version; uninstalling first deletes your projects.\n"
+  "notes": "## Reverse, Stabilize and background tools work on more phones\n\n- Fixed: on many phones with Android 10 to 12 (and some newer ones), Reverse, Stabilize, Remove background and Blur background always failed, and animated GIFs added as clips stayed still. If a tool failed for you before, please try it again.\n\nInstall it over the old version; uninstalling first deletes your projects.\n"
 }
