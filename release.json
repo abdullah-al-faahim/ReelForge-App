@@ -1,6 +1,6 @@
 {
-  "version": "0.4.25",
+  "version": "0.4.26",
   "date": "2026-12-25",
   "sizeBytes": 43993830,
-  "notes": "## Stop slow jobs\n\n- New: **Cancel** next to the progress bar. Reverse, Remove background, Blur background, Stabilize, Track, Track face, Split scenes and Compound can now be stopped; your project stays as it was.\n- Fixed: closing the editor during one of these jobs left it running to the end for nothing, which used battery and storage. It now stops.\n- Fixed: a job that failed could leave an unused video file behind.\n\nInstall it over the old version; uninstalling first deletes your projects.\n"
+  "notes": "## Android 8 and 9 repaired, phone and slow-motion videos keep their speed\n\n- Fixed: on Android 8 and 9 the app closed when you added a video.\n- Fixed: Reverse, Remove background, Blur background, Stabilize and Track on slow-motion videos (more than 60 frames a second) used the wrong part of the video at the wrong speed.\n- Fixed: phone cameras vary their frame rate, especially in dim light, and the same tools let the picture drift from the sound. They now follow the video's real frame times.\n- Fixed: these tools could make a clip a tenth of a second shorter.\n- Fixed: Reverse, Stabilize and GIF import did not work on Android 8.\n\nInstall it over the old version; uninstalling first deletes your projects.\n"
 }
