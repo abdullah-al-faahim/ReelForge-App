@@ -1,6 +1,6 @@
 {
-  "version": "0.4.26",
-  "date": "2026-12-25",
-  "sizeBytes": 43993830,
-  "notes": "## Android 8 and 9 repaired, phone and slow-motion videos keep their speed\n\n- Fixed: on Android 8 and 9 the app closed when you added a video.\n- Fixed: Reverse, Remove background, Blur background, Stabilize and Track on slow-motion videos (more than 60 frames a second) used the wrong part of the video at the wrong speed.\n- Fixed: phone cameras vary their frame rate, especially in dim light, and the same tools let the picture drift from the sound. They now follow the video's real frame times.\n- Fixed: these tools could make a clip a tenth of a second shorter.\n- Fixed: Reverse, Stabilize and GIF import did not work on Android 8.\n\nInstall it over the old version; uninstalling first deletes your projects.\n"
+  "version": "0.4.27",
+  "date": "2026-12-26",
+  "sizeBytes": 44011538,
+  "notes": "## Saving fixed on Android 8 and 9, clearer export screen\n\n- Fixed: on Android 8 and 9 \"Save cover\" closed the app when storage was not allowed yet. It now asks first.\n- Fixed: on Android 8 and 9 batch export did not ask for storage and could not save.\n- Fixed: declining storage on the export screen left it at \"Exporting 0%\". It now says what is missing, and \"Export again\" asks again.\n- Fixed: a cancelled export kept saying \"Exporting your video\".\n- Fixed: tapping the \"saved\" notification of a GIF or a sound file opened it as a video, and the text named the wrong folder.\n\nInstall it over the old version; uninstalling first deletes your projects.\n"
 }
