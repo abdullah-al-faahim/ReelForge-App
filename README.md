@@ -57,7 +57,7 @@
 2. Open the downloaded `ReelForge.apk`. If Android asks, allow your browser or file manager to install unknown apps.
 3. Updates install over the previous version and keep your projects.
 
-Needs Android 8.0 or newer on a 64-bit ARM phone (almost every phone from the last several years).
+Needs Android 8.0 or newer (Remove background, Blur background and face tracking need Android 9). Works on 64-bit and 32-bit ARM phones and tablets, upright, held sideways or in split screen.
 
 ## Privacy
 
