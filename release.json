@@ -1,6 +1,6 @@
 {
-  "version": "0.4.27",
+  "version": "0.4.28",
   "date": "2026-12-26",
-  "sizeBytes": 44011538,
-  "notes": "## Saving fixed on Android 8 and 9, clearer export screen\n\n- Fixed: on Android 8 and 9 \"Save cover\" closed the app when storage was not allowed yet. It now asks first.\n- Fixed: on Android 8 and 9 batch export did not ask for storage and could not save.\n- Fixed: declining storage on the export screen left it at \"Exporting 0%\". It now says what is missing, and \"Export again\" asks again.\n- Fixed: a cancelled export kept saying \"Exporting your video\".\n- Fixed: tapping the \"saved\" notification of a GIF or a sound file opened it as a video, and the text named the wrong folder.\n\nInstall it over the old version; uninstalling first deletes your projects.\n"
+  "sizeBytes": 44016746,
+  "notes": "## Frozen pictures fixed, slow tools faster\n\n- Fixed: Reverse, Remove background, Blur background, Stabilize and imported GIFs could come out with a picture that froze part way while the sound went on. If one of your clips has this, undo the tool (or add the clip again) and run it once more.\n- Fixed: some phones refused videos they can play (\"This device cannot play some files\"), mostly high-quality or upright 1080p ones.\n- Faster: Reverse, Stabilize and Track read video with one decoder that keeps running. The gain is largest on Android 8, where Reverse took several times as long before.\n- Faster: Stabilize now moves the picture on the graphics chip.\n\nSpeeds were measured on emulators; your phone will differ. HDR videos are read as before.\n\nInstall it over the old version; uninstalling first deletes your projects.\n"
 }
