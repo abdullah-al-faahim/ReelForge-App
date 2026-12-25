@@ -1,6 +1,6 @@
 {
-  "version": "0.4.22",
+  "version": "0.4.23",
   "date": "2026-12-25",
   "sizeBytes": 30505157,
-  "notes": "## Chroma key: Auto finds your screen's real colour\n\n- New: **Auto** in Effects > Key & mask > Chroma key. It measures the green or blue screen in the clip and sets the key to its actual colour and shades. Before, the key always looked for pure green or pure blue, so most real screens needed a lot of Range, and dim or unevenly lit ones did not go away at all.\n- If the clip has no green or blue screen, the app says so and changes nothing. A large area of green or blue clothes or sky can be taken for a screen; tap Undo if that happens.\n- If the person wears another shade of the screen's colour, Auto lowers Spill so the clothes keep their colour. You can still fine-tune with the sliders, or choose Green or Blue as before.\n\nInstall it over the old version; uninstalling first deletes your projects.\n"
+  "notes": "## 3D tilt no longer cuts off corners\n\n- Fixed: a clip that was made smaller and turned with **Effects > 3D tilt** lost its nearest corners, as if cut with a ruler. The whole picture now stays visible, at the same size and place as before, also while the tilt is animated with keyframes.\n- If a mask, frame or blur comes after the tilt in the effect list, the corners can still be cut.\n- Fixed: where two video overlays cover each other, the preview showed the wrong one on top. It now shows the same order as the exported video.\n\nInstall it over the old version; uninstalling first deletes your projects.\n"
 }
