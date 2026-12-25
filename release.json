@@ -1,6 +1,6 @@
 {
-  "version": "0.4.24",
+  "version": "0.4.25",
   "date": "2026-12-25",
-  "sizeBytes": 43993834,
-  "notes": "## Runs on more phones\n\n- New: ReelForge now installs on **32-bit phones** too, which many low-cost and older models are. Before, those phones refused the app. It still needs Android 8.0 or newer.\n- Fixed: with the phone **held sideways** or in **split screen**, the editor's preview was only a thin strip. Sideways, the preview now sits beside the timeline; in split screen they share the height.\n- Fixed: on small screens, or with large system text, the time ran under the Play button.\n- Fixed: on Android 8.0 and 8.1, **Remove background**, Blur background and face tracking closed the app. They need Android 9 or newer, and the app now says so.\n- Fixed: after adding captions while the video was paused, the preview went black until you pressed Play.\n- The camera cutout and side navigation buttons no longer cover parts of the app when the phone is held sideways.\n\nOn 32-bit phones, editing, preview and export are tested. Auto captions and Remove background are included but not yet tested on a real 32-bit phone; if either one fails on yours, please report it.\n\nThe download is larger because it now contains the code for both kinds of phone.\n\nInstall it over the old version; uninstalling first deletes your projects.\n"
+  "sizeBytes": 43993830,
+  "notes": "## Stop slow jobs\n\n- New: **Cancel** next to the progress bar. Reverse, Remove background, Blur background, Stabilize, Track, Track face, Split scenes and Compound can now be stopped; your project stays as it was.\n- Fixed: closing the editor during one of these jobs left it running to the end for nothing, which used battery and storage. It now stops.\n- Fixed: a job that failed could leave an unused video file behind.\n\nInstall it over the old version; uninstalling first deletes your projects.\n"
 }
