@@ -1,6 +1,6 @@
 {
-  "version": "0.4.31",
+  "version": "0.4.32",
   "date": "2026-12-26",
-  "sizeBytes": 44016746,
-  "notes": "## Faster GIFs and face tracking\n\n- **GIF export is much faster.** A 15-second GIF took less than a third of the time in our emulator test.\n- **Track face (Mosaic) is about five times faster**, and follows the face as closely as before.\n- GIFs now play at the right speed. They ran about 4% too fast.\n- White and bright colours in GIFs are no longer slightly dimmed.\n- Cancelling a GIF export stops it at once, so the next export starts right away.\n\nTrack face needs Android 9 or later. Tested on Android 8, 11 and 15 emulators (Track face on Android 15), not yet on a real phone.\n\nInstall it over the old version; uninstalling first deletes your projects.\n"
+  "sizeBytes": 44016742,
+  "notes": "## No more frozen moment at the start of clips\n\n- Fixed: on some phones with Android 10 or later, every clip in an exported video could start with a picture that stood still for a few frames. Exports now show every frame.\n- The same fix applies to the light copies the preview plays.\n\nTested on Android 8, 11 and 15 emulators, not yet on a real phone.\n\nInstall it over the old version; uninstalling first deletes your projects.\n"
 }
