@@ -1,6 +1,6 @@
 {
-  "version": "0.4.32",
-  "date": "2026-12-26",
+  "version": "0.4.33",
+  "date": "2026-12-27",
   "sizeBytes": 44016742,
-  "notes": "## No more frozen moment at the start of clips\n\n- Fixed: on some phones with Android 10 or later, every clip in an exported video could start with a picture that stood still for a few frames. Exports now show every frame.\n- The same fix applies to the light copies the preview plays.\n\nTested on Android 8, 11 and 15 emulators, not yet on a real phone.\n\nInstall it over the old version; uninstalling first deletes your projects.\n"
+  "notes": "## Auto reframe keeps the person in view\n\n- Fixed: Auto reframe often lost the person in wide videos, or did not find a face at all. It now finds smaller faces, follows them smoothly and respects your crop, zoom, mirroring and speed curve.\n- Fixed: moving a clip that fills the screen left a black area beside it. It now shows the hidden part of the picture instead. This also works when you drag the clip with a finger.\n- Track face finds more faces and follows them more closely. Both face tools take longer than before.\n- You can see the progress of Auto reframe and cancel it.\n- The cover now shows the clip moved, zoomed and turned the way you placed it.\n\nThe face tools need Android 9 or later. Tested on Android 8, 11 and 15 emulators, not yet on a real phone.\n\nInstall it over the old version; uninstalling first deletes your projects.\n"
 }
