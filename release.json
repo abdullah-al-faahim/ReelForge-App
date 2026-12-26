@@ -1,6 +1,6 @@
 {
-  "version": "0.4.29",
+  "version": "0.4.30",
   "date": "2026-12-26",
-  "sizeBytes": 44016746,
-  "notes": "## Reverse, Stabilize and background tools work on more phones\n\n- Fixed: on many phones with Android 10 to 12 (and some newer ones), Reverse, Stabilize, Remove background and Blur background always failed, and animated GIFs added as clips stayed still. If a tool failed for you before, please try it again.\n\nInstall it over the old version; uninstalling first deletes your projects.\n"
+  "sizeBytes": 44016742,
+  "notes": "## Overlays show up when you open a project\n\n- Fixed: in projects with video overlays, the overlays (and titles or stickers with them) could stay invisible in the preview after opening, until you touched something.\n- Fixed: clips and stickers added at the start of the video could begin a moment late and miss the first frame.\n- Fixed: closing the editor, or going to Export, while a project was still loading could freeze the app.\n- Fixed: exported videos with captions, titles or stickers no longer begin with a black frame.\n- Fixed: the paused preview has the right size and place after going in or out of fullscreen and after changing the aspect ratio, also at the end of the video.\n- Fixed: after quick edits on a slow phone, the preview or a video overlay in it could freeze until you pressed Play or edited again.\n\nInstall it over the old version; uninstalling first deletes your projects.\n"
 }
