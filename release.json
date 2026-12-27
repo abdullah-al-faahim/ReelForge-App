@@ -1,6 +1,6 @@
 {
-  "version": "0.4.39",
+  "version": "0.4.40",
   "date": "2026-12-28",
-  "sizeBytes": 44037478,
-  "notes": "**Cuts no longer flatten speed curves**\n\n- **Split, trim, Remove silence, Split scenes, Cut to beat, Roll and Slide:** a clip with a speed curve (Montage, Bullet, Hero, Flash or your own) now keeps its curve. Until now the clip changed to one constant speed as soon as it was cut or trimmed.\n- **Longer clips:** drag the end of such a clip and it goes on at the speed it ends with.\n- **Join** puts the parts of a cut curve back together.\n- **Captions, beats, pauses and shorts** now land at the right moment on clips with a speed curve.\n- **Transitions** after a clip with a speed curve now keep moving instead of holding its last frame.\n- **Shorts** made from a long video keep its speed curve and keyframes.\n- **Remove silence** no longer replays a clip's in and out animation at every cut.\n\nClips that were already cut keep the constant speed they have; choose the curve again to get it back.\n"
+  "sizeBytes": 44037470,
+  "notes": "**Break apart on cut compound clips**\n\n- **Break apart:** when a compound clip was split or trimmed, each part now gives back only the clips it shows. Until now every part gave back all of them, so the video doubled.\n- Clips you get back can still be pulled longer to bring back what was trimmed off.\n- **Replace** accepts a video that is a few frames short for a clip with a speed curve, as it does for other clips.\n"
 }
