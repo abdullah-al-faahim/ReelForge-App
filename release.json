@@ -1,6 +1,6 @@
 {
-  "version": "0.4.35",
+  "version": "0.4.36",
   "date": "2026-12-27",
   "sizeBytes": 44016742,
-  "notes": "**Tracked titles and stickers stay on target**\n\n- **Track works on moving clips.** A title, sticker or overlay that follows something in the video now stays on it when the clip pans, zooms or turns. Before, it drifted away.\n- **Edit in any order.** Use Auto reframe, drag, zoom or crop the clip, or change the aspect ratio after tracking, and the tracked title moves along. One Undo takes both back. This also works for titles you tracked in earlier versions.\n\nTitles you placed or animated yourself stay where you put them.\n"
+  "notes": "**Exact frames on older Android versions**\n\nOn Android 8 (and any version up to 10 with the same fault), some tools were two frames late in many videos. Fixed:\n\n- **Split scenes** cuts exactly at the change of shot. Before, the last two frames of a clip already showed the next shot.\n- **Reverse, Stabilize, Remove background and Blur background** keep picture and sound together.\n- **Freeze** takes the frame you see, and tracked titles no longer lag behind.\n\nClips you already split, reversed or tracked keep their old result; run the tool again on them if you need it.\n\nNothing changes on Android 11 and newer.\n"
 }
