@@ -1,6 +1,6 @@
 {
-  "version": "0.4.38",
+  "version": "0.4.39",
   "date": "2026-12-28",
-  "sizeBytes": 44037474,
-  "notes": "**Cuts no longer break zooms and pans**\n\n- **Split, Split scenes and Remove silence:** a clip with keyframes (a slow zoom, a pan, a fade) now keeps moving exactly as before the cut. Until now each part stood still or jumped to another size or place.\n- **Join** puts such parts back together as they were.\n- **Freeze and Punch-in** keep the clip's look: crop, position, zoom, filters and effects. They used to show the plain video frame.\n- **Auto reframe and slow zooms** now also work on trimmed or split clips that have other keyframes.\n- **Tracked titles** no longer slide for a moment at a cut when you move or zoom only one side of it.\n- **Full phone:** half-written timeline pictures and transition pictures are no longer kept.\n\nProjects that were already split keep the motion they have; undo and split again, or set the keyframes again, to get it back.\n"
+  "sizeBytes": 44037478,
+  "notes": "**Cuts no longer flatten speed curves**\n\n- **Split, trim, Remove silence, Split scenes, Cut to beat, Roll and Slide:** a clip with a speed curve (Montage, Bullet, Hero, Flash or your own) now keeps its curve. Until now the clip changed to one constant speed as soon as it was cut or trimmed.\n- **Longer clips:** drag the end of such a clip and it goes on at the speed it ends with.\n- **Join** puts the parts of a cut curve back together.\n- **Captions, beats, pauses and shorts** now land at the right moment on clips with a speed curve.\n- **Transitions** after a clip with a speed curve now keep moving instead of holding its last frame.\n- **Shorts** made from a long video keep its speed curve and keyframes.\n- **Remove silence** no longer replays a clip's in and out animation at every cut.\n\nClips that were already cut keep the constant speed they have; choose the curve again to get it back.\n"
 }
