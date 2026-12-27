@@ -1,6 +1,6 @@
 {
-  "version": "0.4.42",
+  "version": "0.4.43",
   "date": "2026-12-28",
-  "sizeBytes": 44037922,
-  "notes": "**Remove background on turned clips**\n\n- **Remove background** and **Blur background** now find the person in clips you turned with Turn 90°. Until now they looked at the sideways picture and could lose parts of the person.\n- If you already used one of them on a turned clip in 0.4.41, press Undo and run it again, or replace the clip with the original video.\n"
+  "sizeBytes": 44038498,
+  "notes": "**Crash fix for silent music, and faster audio export**\n\n- **Crash fix:** setting a music or sound clip to volume 0 closed the app, and the project could not be opened again. This is fixed, and projects that were stuck open again after the update. Please update if you use music.\n- **Audio export** no longer draws the picture first, so it is faster and needs less free space. The sound is the same as before.\n- Exporting audio from a project without any sound now says so.\n"
 }
