@@ -1,6 +1,6 @@
 {
-  "version": "0.4.37",
-  "date": "2026-12-27",
-  "sizeBytes": 44037478,
-  "notes": "**No more crash on a full phone, and clearer buttons and messages**\n\n- **Full phone:** an edit made when the phone's storage was full could crash the app. Now ReelForge tells you that the change is not saved yet, keeps it, and saves it once you free some space and come back.\n- **Transform:** a selected clip had a second button called Adjust, with the same icon as the colour one. It is now called Transform (position, size, rotation, opacity). Adjust layer has its own icon too.\n- **Freeze, Reverse, Stabilize, tracking and more** now say what went wrong: the phone is full, or the clip's file was removed and needs Replace.\n- **Save cover** without storage permission now tells you that the cover is set and how to save it to the gallery. A cover that cannot be read is no longer saved as a black picture.\n- **Draw:** your drawing stays if it could not be saved.\n- **Freeze and Punch-in** at the very start of the video now put the still in front of the clip; before, it landed after it.\n"
+  "version": "0.4.38",
+  "date": "2026-12-28",
+  "sizeBytes": 44037474,
+  "notes": "**Cuts no longer break zooms and pans**\n\n- **Split, Split scenes and Remove silence:** a clip with keyframes (a slow zoom, a pan, a fade) now keeps moving exactly as before the cut. Until now each part stood still or jumped to another size or place.\n- **Join** puts such parts back together as they were.\n- **Freeze and Punch-in** keep the clip's look: crop, position, zoom, filters and effects. They used to show the plain video frame.\n- **Auto reframe and slow zooms** now also work on trimmed or split clips that have other keyframes.\n- **Tracked titles** no longer slide for a moment at a cut when you move or zoom only one side of it.\n- **Full phone:** half-written timeline pictures and transition pictures are no longer kept.\n\nProjects that were already split keep the motion they have; undo and split again, or set the keyframes again, to get it back.\n"
 }
