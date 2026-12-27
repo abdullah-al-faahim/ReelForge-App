@@ -1,6 +1,6 @@
 {
-  "version": "0.4.40",
+  "version": "0.4.41",
   "date": "2026-12-28",
-  "sizeBytes": 44037470,
-  "notes": "**Break apart on cut compound clips**\n\n- **Break apart:** when a compound clip was split or trimmed, each part now gives back only the clips it shows. Until now every part gave back all of them, so the video doubled.\n- Clips you get back can still be pulled longer to bring back what was trimmed off.\n- **Replace** accepts a video that is a few frames short for a clip with a speed curve, as it does for other clips.\n"
+  "sizeBytes": 44037922,
+  "notes": "**Turn sideways videos, and steadier exports**\n\n- **Turn 90°:** a new button in Transform and Crop turns a video or photo that was recorded sideways. The turned picture fills the screen like any other, and crop, Auto reframe, face mosaic, split screen and thumbnails follow it.\n- **Export fix:** in projects with a video overlay and a title or photo, single frames could come out black or show the wrong video. This is fixed. If an earlier export flickers, export it again.\n- **Crop:** moving Zoom or the position of a crop with an unusual shape, such as one made by a split screen, keeps that shape instead of jumping to the original one.\n\nGood to know: after turning a clip that has a tracked mosaic, track it again. The Reset button in Transform does not undo the turn; press Turn 90° until it is right, or use Undo.\n"
 }
