@@ -1,6 +1,6 @@
 {
-  "version": "0.4.34",
+  "version": "0.4.35",
   "date": "2026-12-27",
   "sizeBytes": 44016742,
-  "notes": "## Transitions and Freeze frame at the end of a video\n\n- Fixed on Android 8: when a clip ran to the very end of its video, the transition after it became a hard cut in the exported video.\n- Fixed on Android 8: Freeze frame at the end of a video failed with \"Some files could not be imported\".\n\n- On newer phones the same could happen now and then while the phone was busy.\n\nThe app now reads such frames with its own decoder when Android cannot.\n\nTested on Android 8, 11 and 15 emulators, not yet on a real phone.\n\nInstall it over the old version; uninstalling first deletes your projects.\n"
+  "notes": "**Tracked titles and stickers stay on target**\n\n- **Track works on moving clips.** A title, sticker or overlay that follows something in the video now stays on it when the clip pans, zooms or turns. Before, it drifted away.\n- **Edit in any order.** Use Auto reframe, drag, zoom or crop the clip, or change the aspect ratio after tracking, and the tracked title moves along. One Undo takes both back. This also works for titles you tracked in earlier versions.\n\nTitles you placed or animated yourself stay where you put them.\n"
 }
