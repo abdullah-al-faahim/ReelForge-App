@@ -1,6 +1,6 @@
 {
-  "version": "0.4.45",
+  "version": "0.4.46",
   "date": "2026-12-28",
   "sizeBytes": 44040222,
-  "notes": "**Smoother preview on slower phones**\n\n- The preview could stay at 0:00 or stop at a cut on slower phones, because the app gave up just as the video was ready. It now waits for as long as the phone needs. This also helps projects with transitions.\n- **Projects with video overlays:** if a phone can't play all overlays at once, the main video and the sound now keep playing, and the overlays are shown as still pictures that change about once a second. Before, playback stopped. Exports are not affected.\n"
+  "notes": "**Fast cuts play in the preview**\n\n- Videos cut to the beat, with clips of a quarter of a second or shorter, now play in the preview. Before, the preview stood still where the short clips began.\n- Known: several photos of half a second or less in a row can still make the preview pause at some cuts. Exports are not affected.\n"
 }
