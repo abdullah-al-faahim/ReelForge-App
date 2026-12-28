@@ -1,6 +1,6 @@
 {
-  "version": "0.4.50",
+  "version": "0.4.51",
   "date": "2026-12-28",
-  "sizeBytes": 44149096,
-  "notes": "**Export progress no longer seems stuck**\n\n- The export percentage now follows what is really written to your video. Before, it could stand at 100% for the last part of an export, or at 70% when making a GIF, while the app was still working.\n- Making a GIF needs less memory.\n"
+  "sizeBytes": 44149100,
+  "notes": "**Lighter export screen**\n\n- The export screen now leaves more of the phone's power to the export itself. Before, its glowing ring was redrawn on every display frame while your video was being made. In our tests on an emulator, exports finished noticeably sooner; how much a phone gains depends on the phone.\n"
 }
