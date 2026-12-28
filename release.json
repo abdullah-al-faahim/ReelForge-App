@@ -1,6 +1,6 @@
 {
-  "version": "0.4.46",
+  "version": "0.4.47",
   "date": "2026-12-28",
-  "sizeBytes": 44040222,
-  "notes": "**Fast cuts play in the preview**\n\n- Videos cut to the beat, with clips of a quarter of a second or shorter, now play in the preview. Before, the preview stood still where the short clips began.\n- Known: several photos of half a second or less in a row can still make the preview pause at some cuts. Exports are not affected.\n"
+  "sizeBytes": 44149096,
+  "notes": "**Fast photo cuts, and see-through pictures in their true colours**\n\n- Photos cut to the beat, shorter than a second each, no longer make the preview stand still. On slow phones the preview may skip some of them; exports always show every photo.\n- See-through pictures (PNG, WebP) on the main track are no longer too dark, in the preview and in exported videos.\n"
 }
