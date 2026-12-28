@@ -1,6 +1,6 @@
 {
-  "version": "0.4.53",
+  "version": "0.4.54",
   "date": "2026-12-29",
   "sizeBytes": 44149100,
-  "notes": "## Smoother dragging through small videos\n\n- **More pictures while you drag along the timeline** in small videos such as those saved from chat apps, the web or screen recordings. These can only be opened quickly at a few points, often 5 to 10 seconds apart, so the preview fell behind your finger. ReelForge now makes a small preview copy of them in the background, as it already did for larger videos.\n- The copy is made when you add such a video, or when you open a project that has one. It is kept in the app's cache, which has a size limit. **Exports still use your original video.**\n\nIn a test on an Android 15 emulator, four 5-second drags through three clips showed 27 and 37 pictures in two runs, up from 7. With a photo between the clips the gain was smaller.\n\nPhones that have only Android's old built-in video encoder do not get this copy, because it would not help there. Tested on emulators, not on a real phone.\n"
+  "notes": "## Transform: Undo and Reset work as you expect\n\n- **One tap on Undo takes back a keyframe.** Adding or removing a keyframe in Transform used to need up to five taps on Undo. Moving, scaling or turning a clip that has keyframes is now one step too.\n- **Reset also undoes Turn 90°**, in both Transform and Crop. Before, the picture stayed turned.\n- **The keyframe button in Transform always responds.** When only an effect or the volume had a keyframe at that moment, the button was lit but tapping it did nothing. It now shows and changes the picture's own keyframes.\n\nTested on an Android 15 emulator, not on a real phone.\n"
 }
