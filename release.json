@@ -1,6 +1,6 @@
 {
-  "version": "0.4.51",
-  "date": "2026-12-28",
+  "version": "0.4.52",
+  "date": "2026-12-29",
   "sizeBytes": 44149100,
-  "notes": "**Lighter export screen**\n\n- The export screen now leaves more of the phone's power to the export itself. Before, its glowing ring was redrawn on every display frame while your video was being made. In our tests on an emulator, exports finished noticeably sooner; how much a phone gains depends on the phone.\n"
+  "notes": "**Smoother editor while playing**\n\n- The editor does less work for each picture on the screen while your video plays, so the timeline has more room to move smoothly, above all on slower phones and on screens with a high refresh rate.\n"
 }
