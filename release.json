@@ -1,6 +1,6 @@
 {
-  "version": "0.4.54",
+  "version": "0.4.55",
   "date": "2026-12-29",
-  "sizeBytes": 44149100,
-  "notes": "## Transform: Undo and Reset work as you expect\n\n- **One tap on Undo takes back a keyframe.** Adding or removing a keyframe in Transform used to need up to five taps on Undo. Moving, scaling or turning a clip that has keyframes is now one step too.\n- **Reset also undoes Turn 90°**, in both Transform and Crop. Before, the picture stayed turned.\n- **The keyframe button in Transform always responds.** When only an effect or the volume had a keyframe at that moment, the button was lit but tapping it did nothing. It now shows and changes the picture's own keyframes.\n\nTested on an Android 15 emulator, not on a real phone.\n"
+  "sizeBytes": 44149096,
+  "notes": "## One tap on Undo takes back what you added\n\nThese used to be two steps, so the first Undo left something behind:\n\n- **The first clip in a project.** Undo now also brings back the old canvas shape.\n- **Titles, stickers, the countdown, overlays and sounds** that needed a new track. Undo used to leave an empty track.\n- **Freeze and the punch-in hook.** Undo used to leave the clip cut in two.\n\nAlso fixed: **an empty project now shows a black preview.** After you deleted or undid the only clip, its picture used to stay on screen.\n\n**The \"+\" button after the last clip is easy to see now.** It was almost black on black, which made an empty project confusing.\n\nIf you pick several files at once, each one is still its own Undo step.\n\nTested on an Android 15 emulator, not on a real phone.\n"
 }
