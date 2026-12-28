@@ -1,6 +1,6 @@
 {
-  "version": "0.4.47",
+  "version": "0.4.48",
   "date": "2026-12-28",
   "sizeBytes": 44149096,
-  "notes": "**Fast photo cuts, and see-through pictures in their true colours**\n\n- Photos cut to the beat, shorter than a second each, no longer make the preview stand still. On slow phones the preview may skip some of them; exports always show every photo.\n- See-through pictures (PNG, WebP) on the main track are no longer too dark, in the preview and in exported videos.\n"
+  "notes": "**Short sped-up clips play in the preview**\n\n- A project that begins with a sped-up clip shorter than half a second now plays in the preview, from 3× up to 100×. Before, the preview stayed at 0:00.\n- Known: after a very fast clip (40× or more) the preview can pause until the phone has read the whole video. Exports are not affected.\n"
 }
