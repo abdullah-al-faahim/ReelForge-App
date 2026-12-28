@@ -1,6 +1,6 @@
 {
-  "version": "0.4.48",
+  "version": "0.4.49",
   "date": "2026-12-28",
-  "sizeBytes": 44149096,
-  "notes": "**Short sped-up clips play in the preview**\n\n- A project that begins with a sped-up clip shorter than half a second now plays in the preview, from 3× up to 100×. Before, the preview stayed at 0:00.\n- Known: after a very fast clip (40× or more) the preview can pause until the phone has read the whole video. Exports are not affected.\n"
+  "sizeBytes": 44149092,
+  "notes": "**Projects open more smoothly on slow phones**\n\n- The preview no longer loads again each time a thumbnail or waveform is ready. On slow phones this could freeze the screen for seconds, several times in a row, just after a project was opened. It still loads again when a smaller copy of a large video is ready, which makes playing smoother.\n"
 }
