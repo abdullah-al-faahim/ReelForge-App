@@ -1,6 +1,6 @@
 {
-  "version": "0.4.44",
+  "version": "0.4.45",
   "date": "2026-12-28",
-  "sizeBytes": 44039362,
-  "notes": "**Deleted photos no longer close the app, and speed buttons always work**\n\n- **Crash fix:** a project with a photo that was deleted from the phone closed the app. Now it opens, and tells you that a file is missing. Use Replace to pick it again.\n- One deleted video or sound no longer keeps the rest of the project from playing. An export tells you when a file is missing, instead of leaving the clip out.\n- **Speed:** 1.5×, 3× and some other speeds did nothing on many clips that were not trimmed. They work now.\n- **Crash fix:** very long curved titles, and very large ones, no longer close the app or stop playback.\n- One broken video no longer keeps later videos from getting their smooth preview copy.\n- Longer messages in the editor stay on screen long enough to read.\n"
+  "sizeBytes": 44040222,
+  "notes": "**Smoother preview on slower phones**\n\n- The preview could stay at 0:00 or stop at a cut on slower phones, because the app gave up just as the video was ready. It now waits for as long as the phone needs. This also helps projects with transitions.\n- **Projects with video overlays:** if a phone can't play all overlays at once, the main video and the sound now keep playing, and the overlays are shown as still pictures that change about once a second. Before, playback stopped. Exports are not affected.\n"
 }
