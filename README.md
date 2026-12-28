@@ -67,6 +67,16 @@ No account, no ads, no analytics. Your videos stay on your phone; the app only g
 
 ReelForge is in testing. Builds are signed for testing and marked "test build" in each release. Found a problem? [Open an issue](https://github.com/abdullah-al-faahim/ReelForge-App/issues) and, if you can, attach the diagnostics log (Settings → Save diagnostics log). The log stays on your phone unless you share it.
 
+## Star History
+
+<a href="https://www.star-history.com/?repos=abdullah-al-faahim%2FReelForge-App&type=date&legend=top-left">
+ <picture>
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=abdullah-al-faahim/ReelForge-App&type=date&theme=dark&legend=top-left" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=abdullah-al-faahim/ReelForge-App&type=date&legend=top-left" />
+   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=abdullah-al-faahim/ReelForge-App&type=date&legend=top-left" />
+ </picture>
+</a>
+
 ## Credits
 
 Made by **Abdullah Al Faahim**.
