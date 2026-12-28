@@ -1,6 +1,6 @@
 {
-  "version": "0.4.43",
+  "version": "0.4.44",
   "date": "2026-12-28",
-  "sizeBytes": 44038498,
-  "notes": "**Crash fix for silent music, and faster audio export**\n\n- **Crash fix:** setting a music or sound clip to volume 0 closed the app, and the project could not be opened again. This is fixed, and projects that were stuck open again after the update. Please update if you use music.\n- **Audio export** no longer draws the picture first, so it is faster and needs less free space. The sound is the same as before.\n- Exporting audio from a project without any sound now says so.\n"
+  "sizeBytes": 44039362,
+  "notes": "**Deleted photos no longer close the app, and speed buttons always work**\n\n- **Crash fix:** a project with a photo that was deleted from the phone closed the app. Now it opens, and tells you that a file is missing. Use Replace to pick it again.\n- One deleted video or sound no longer keeps the rest of the project from playing. An export tells you when a file is missing, instead of leaving the clip out.\n- **Speed:** 1.5×, 3× and some other speeds did nothing on many clips that were not trimmed. They work now.\n- **Crash fix:** very long curved titles, and very large ones, no longer close the app or stop playback.\n- One broken video no longer keeps later videos from getting their smooth preview copy.\n- Longer messages in the editor stay on screen long enough to read.\n"
 }
