@@ -1,6 +1,6 @@
 {
-  "version": "0.4.52",
+  "version": "0.4.53",
   "date": "2026-12-29",
   "sizeBytes": 44149100,
-  "notes": "**Smoother editor while playing**\n\n- The editor does less work for each picture on the screen while your video plays, so the timeline has more room to move smoothly, above all on slower phones and on screens with a high refresh rate.\n"
+  "notes": "## Smoother dragging through small videos\n\n- **More pictures while you drag along the timeline** in small videos such as those saved from chat apps, the web or screen recordings. These can only be opened quickly at a few points, often 5 to 10 seconds apart, so the preview fell behind your finger. ReelForge now makes a small preview copy of them in the background, as it already did for larger videos.\n- The copy is made when you add such a video, or when you open a project that has one. It is kept in the app's cache, which has a size limit. **Exports still use your original video.**\n\nIn a test on an Android 15 emulator, four 5-second drags through three clips showed 27 and 37 pictures in two runs, up from 7. With a photo between the clips the gain was smaller.\n\nPhones that have only Android's old built-in video encoder do not get this copy, because it would not help there. Tested on emulators, not on a real phone.\n"
 }
