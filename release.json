@@ -1,6 +1,6 @@
 {
-  "version": "0.4.49",
+  "version": "0.4.50",
   "date": "2026-12-28",
-  "sizeBytes": 44149092,
-  "notes": "**Projects open more smoothly on slow phones**\n\n- The preview no longer loads again each time a thumbnail or waveform is ready. On slow phones this could freeze the screen for seconds, several times in a row, just after a project was opened. It still loads again when a smaller copy of a large video is ready, which makes playing smoother.\n"
+  "sizeBytes": 44149096,
+  "notes": "**Export progress no longer seems stuck**\n\n- The export percentage now follows what is really written to your video. Before, it could stand at 100% for the last part of an export, or at 70% when making a GIF, while the app was still working.\n- Making a GIF needs less memory.\n"
 }
