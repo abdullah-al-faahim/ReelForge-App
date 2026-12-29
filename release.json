@@ -1,6 +1,6 @@
 {
-  "version": "0.4.56",
+  "version": "0.4.57",
   "date": "2026-12-29",
-  "sizeBytes": 44149124,
-  "notes": "Fixes for small phones and large text.\n\n- **Buttons in the panels no longer get squeezed.** With large text on a small phone, \"Reset\" in Transform was crushed to one letter per line and pushed the sliders out of the panel. Buttons that do not fit now move to the next line. The same change was made in the sound, cover, draw, text, captions, templates, silence and export panels.\n- **Tabs in the Audio and Animation panels** scroll when their names are too long, instead of showing \"Recor\".\n- **Text panel:** the tab with ready-made looks is now called \"Presets\", so it is not confused with \"Style\" (in Bangla both had the same name).\n- **Home screen:** the four tools go in two rows when the text is large, so \"Templates\" is no longer broken inside the word.\n- **Timeline:** the trim handle no longer covers the end of \"Mute clip\".\n\nChecked on an Android 15 emulator: small phone with large text (English and Bangla), and narrow, normal, half-height, tablet and sideways screens in English. The row of buttons above a finished transcript was changed too but not opened in this check. Not tested on a real phone.\n"
+  "sizeBytes": 44149128,
+  "notes": "- **Picking several files is one step for Undo.** Ten clips picked together used to need ten taps on Undo; now one tap removes them all, and Redo brings them all back.\n- **A damaged video no longer crashes the app.** Picking a video that Android cannot read closed ReelForge. It is now left out with a message, and the other files you picked are still added.\n- **Less work when adding many files:** the preview is built once, after the last file, instead of again for each one.\n"
 }
