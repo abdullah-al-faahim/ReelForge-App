@@ -1,6 +1,6 @@
 {
-  "version": "0.4.57",
-  "date": "2026-12-29",
+  "version": "0.4.58",
+  "date": "2026-12-30",
   "sizeBytes": 44149128,
-  "notes": "- **Picking several files is one step for Undo.** Ten clips picked together used to need ten taps on Undo; now one tap removes them all, and Redo brings them all back.\n- **A damaged video no longer crashes the app.** Picking a video that Android cannot read closed ReelForge. It is now left out with a message, and the other files you picked are still added.\n- **Less work when adding many files:** the preview is built once, after the last file, instead of again for each one.\n"
+  "notes": "- **Smoother timeline while playing.** The timeline used to stand still for a few screen frames and then jump. It now glides evenly with the video and sound.\n- **Less lag right after adding large videos.** ReelForge makes light copies of them for the preview. While you play, that work now steps aside, and it no longer interrupts playback when a copy is ready.\n- **GIFs work everywhere on the main video.** A GIF with a single picture, or one whose download was cut short, showed a black preview and could not be exported. The same happened with any GIF used in Replace or in a template. They now play and export.\n- **Detect beats no longer closes the app** when the music file was deleted from the phone or is damaged.\n- **Sound tools keep going with damaged files:** the part before the damage is used.\n\nIf a project already has a GIF that shows black, delete that clip and add the GIF again.\n"
 }
