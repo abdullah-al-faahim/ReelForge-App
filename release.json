@@ -1,6 +1,6 @@
 {
-  "version": "0.4.59",
+  "version": "0.4.60",
   "date": "2026-12-30",
-  "sizeBytes": 44149828,
-  "notes": "- **Incomplete and damaged videos work now.** A video whose download or copy broke off, or that is damaged inside, used to stop the preview and leave the export hanging, even when all other clips were fine. ReelForge now keeps the part that can be played, without losing quality, and tells you when it does.\n\nIf a project already has such a clip, delete it and add the video again.\n"
+  "sizeBytes": 44149824,
+  "notes": "- **Smoother preview of 60 fps and wide videos.** The light copy that ReelForge plays while you edit kept all 60 frames a second, more than some phones can show in time. It now has 30, and wide videos are no longer drawn larger than the screen shows them. Your exported video keeps its full size and frame rate.\n\nAfter the update, ReelForge makes the light copies of your 60 fps videos again when you open a project. Until a copy is ready, the original plays.\n"
 }
