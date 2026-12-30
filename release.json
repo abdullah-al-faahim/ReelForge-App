@@ -1,6 +1,6 @@
 {
-  "version": "0.4.58",
+  "version": "0.4.59",
   "date": "2026-12-30",
-  "sizeBytes": 44149128,
-  "notes": "- **Smoother timeline while playing.** The timeline used to stand still for a few screen frames and then jump. It now glides evenly with the video and sound.\n- **Less lag right after adding large videos.** ReelForge makes light copies of them for the preview. While you play, that work now steps aside, and it no longer interrupts playback when a copy is ready.\n- **GIFs work everywhere on the main video.** A GIF with a single picture, or one whose download was cut short, showed a black preview and could not be exported. The same happened with any GIF used in Replace or in a template. They now play and export.\n- **Detect beats no longer closes the app** when the music file was deleted from the phone or is damaged.\n- **Sound tools keep going with damaged files:** the part before the damage is used.\n\nIf a project already has a GIF that shows black, delete that clip and add the GIF again.\n"
+  "sizeBytes": 44149828,
+  "notes": "- **Incomplete and damaged videos work now.** A video whose download or copy broke off, or that is damaged inside, used to stop the preview and leave the export hanging, even when all other clips were fine. ReelForge now keeps the part that can be played, without losing quality, and tells you when it does.\n\nIf a project already has such a clip, delete it and add the video again.\n"
 }
